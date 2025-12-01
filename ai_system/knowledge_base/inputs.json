@@ -1,0 +1,2252 @@
+[
+  {
+    "id": 1,
+    "name": "FarmGrow Organic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Organic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 2,
+    "name": "CropSafe Organic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Organic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 3,
+    "name": "YieldMax Organic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Organic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 4,
+    "name": "EcoFarm Organic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Organic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 5,
+    "name": "AgriBest Organic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Organic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 6,
+    "name": "GreenLife Organic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Organic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 7,
+    "name": "SoilBoost Organic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Organic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 8,
+    "name": "PestAway Organic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Organic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 9,
+    "name": "HarvestPro Organic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Organic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 10,
+    "name": "VetCare Organic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Organic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 11,
+    "name": "NutriFeed Organic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Organic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 12,
+    "name": "GrowFast Organic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Organic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 13,
+    "name": "NatureBest Organic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Organic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 14,
+    "name": "ChemAgro Organic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Organic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 15,
+    "name": "FarmGrow Synthetic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Synthetic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 16,
+    "name": "CropSafe Synthetic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Synthetic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 17,
+    "name": "YieldMax Synthetic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Synthetic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 18,
+    "name": "EcoFarm Synthetic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Synthetic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 19,
+    "name": "AgriBest Synthetic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Synthetic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 20,
+    "name": "GreenLife Synthetic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Synthetic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 21,
+    "name": "SoilBoost Synthetic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Synthetic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 22,
+    "name": "PestAway Synthetic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Synthetic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 23,
+    "name": "HarvestPro Synthetic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Synthetic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 24,
+    "name": "VetCare Synthetic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Synthetic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 25,
+    "name": "NutriFeed Synthetic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Synthetic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 26,
+    "name": "GrowFast Synthetic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Synthetic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 27,
+    "name": "NatureBest Synthetic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Synthetic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 28,
+    "name": "ChemAgro Synthetic Fertilizer",
+    "category": "Fertilizer",
+    "type": "Synthetic",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 29,
+    "name": "FarmGrow Biological Fertilizer",
+    "category": "Fertilizer",
+    "type": "Biological",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 30,
+    "name": "CropSafe Biological Fertilizer",
+    "category": "Fertilizer",
+    "type": "Biological",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 31,
+    "name": "YieldMax Biological Fertilizer",
+    "category": "Fertilizer",
+    "type": "Biological",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 32,
+    "name": "EcoFarm Biological Fertilizer",
+    "category": "Fertilizer",
+    "type": "Biological",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 33,
+    "name": "AgriBest Biological Fertilizer",
+    "category": "Fertilizer",
+    "type": "Biological",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 34,
+    "name": "GreenLife Biological Fertilizer",
+    "category": "Fertilizer",
+    "type": "Biological",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 35,
+    "name": "SoilBoost Biological Fertilizer",
+    "category": "Fertilizer",
+    "type": "Biological",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 36,
+    "name": "PestAway Biological Fertilizer",
+    "category": "Fertilizer",
+    "type": "Biological",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 37,
+    "name": "HarvestPro Biological Fertilizer",
+    "category": "Fertilizer",
+    "type": "Biological",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 38,
+    "name": "VetCare Biological Fertilizer",
+    "category": "Fertilizer",
+    "type": "Biological",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 39,
+    "name": "NutriFeed Biological Fertilizer",
+    "category": "Fertilizer",
+    "type": "Biological",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 40,
+    "name": "GrowFast Biological Fertilizer",
+    "category": "Fertilizer",
+    "type": "Biological",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 41,
+    "name": "NatureBest Biological Fertilizer",
+    "category": "Fertilizer",
+    "type": "Biological",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 42,
+    "name": "ChemAgro Biological Fertilizer",
+    "category": "Fertilizer",
+    "type": "Biological",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 43,
+    "name": "FarmGrow Chemical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Chemical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 44,
+    "name": "CropSafe Chemical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Chemical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 45,
+    "name": "YieldMax Chemical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Chemical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 46,
+    "name": "EcoFarm Chemical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Chemical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 47,
+    "name": "AgriBest Chemical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Chemical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 48,
+    "name": "GreenLife Chemical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Chemical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 49,
+    "name": "SoilBoost Chemical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Chemical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 50,
+    "name": "PestAway Chemical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Chemical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 51,
+    "name": "HarvestPro Chemical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Chemical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 52,
+    "name": "VetCare Chemical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Chemical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 53,
+    "name": "NutriFeed Chemical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Chemical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 54,
+    "name": "GrowFast Chemical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Chemical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 55,
+    "name": "NatureBest Chemical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Chemical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 56,
+    "name": "ChemAgro Chemical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Chemical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 57,
+    "name": "FarmGrow Mineral Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mineral",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 58,
+    "name": "CropSafe Mineral Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mineral",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 59,
+    "name": "YieldMax Mineral Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mineral",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 60,
+    "name": "EcoFarm Mineral Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mineral",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 61,
+    "name": "AgriBest Mineral Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mineral",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 62,
+    "name": "GreenLife Mineral Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mineral",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 63,
+    "name": "SoilBoost Mineral Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mineral",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 64,
+    "name": "PestAway Mineral Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mineral",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 65,
+    "name": "HarvestPro Mineral Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mineral",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 66,
+    "name": "VetCare Mineral Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mineral",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 67,
+    "name": "NutriFeed Mineral Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mineral",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 68,
+    "name": "GrowFast Mineral Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mineral",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 69,
+    "name": "NatureBest Mineral Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mineral",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 70,
+    "name": "ChemAgro Mineral Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mineral",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 71,
+    "name": "FarmGrow Mechanical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mechanical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 72,
+    "name": "CropSafe Mechanical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mechanical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 73,
+    "name": "YieldMax Mechanical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mechanical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 74,
+    "name": "EcoFarm Mechanical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mechanical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 75,
+    "name": "AgriBest Mechanical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mechanical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 76,
+    "name": "GreenLife Mechanical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mechanical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 77,
+    "name": "SoilBoost Mechanical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mechanical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 78,
+    "name": "PestAway Mechanical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mechanical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 79,
+    "name": "HarvestPro Mechanical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mechanical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 80,
+    "name": "VetCare Mechanical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mechanical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 81,
+    "name": "NutriFeed Mechanical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mechanical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 82,
+    "name": "GrowFast Mechanical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mechanical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 83,
+    "name": "NatureBest Mechanical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mechanical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 84,
+    "name": "ChemAgro Mechanical Fertilizer",
+    "category": "Fertilizer",
+    "type": "Mechanical",
+    "usage": "Apply to improve fertilizer efficiency.",
+    "method_of_administration": "Soil Application or Fertigation",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 85,
+    "name": "FarmGrow Organic Pesticide",
+    "category": "Pesticide",
+    "type": "Organic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 86,
+    "name": "CropSafe Organic Pesticide",
+    "category": "Pesticide",
+    "type": "Organic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 87,
+    "name": "YieldMax Organic Pesticide",
+    "category": "Pesticide",
+    "type": "Organic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 88,
+    "name": "EcoFarm Organic Pesticide",
+    "category": "Pesticide",
+    "type": "Organic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 89,
+    "name": "AgriBest Organic Pesticide",
+    "category": "Pesticide",
+    "type": "Organic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 90,
+    "name": "GreenLife Organic Pesticide",
+    "category": "Pesticide",
+    "type": "Organic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 91,
+    "name": "SoilBoost Organic Pesticide",
+    "category": "Pesticide",
+    "type": "Organic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 92,
+    "name": "PestAway Organic Pesticide",
+    "category": "Pesticide",
+    "type": "Organic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 93,
+    "name": "HarvestPro Organic Pesticide",
+    "category": "Pesticide",
+    "type": "Organic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 94,
+    "name": "VetCare Organic Pesticide",
+    "category": "Pesticide",
+    "type": "Organic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 95,
+    "name": "NutriFeed Organic Pesticide",
+    "category": "Pesticide",
+    "type": "Organic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 96,
+    "name": "GrowFast Organic Pesticide",
+    "category": "Pesticide",
+    "type": "Organic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 97,
+    "name": "NatureBest Organic Pesticide",
+    "category": "Pesticide",
+    "type": "Organic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 98,
+    "name": "ChemAgro Organic Pesticide",
+    "category": "Pesticide",
+    "type": "Organic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 99,
+    "name": "FarmGrow Synthetic Pesticide",
+    "category": "Pesticide",
+    "type": "Synthetic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 100,
+    "name": "CropSafe Synthetic Pesticide",
+    "category": "Pesticide",
+    "type": "Synthetic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 101,
+    "name": "YieldMax Synthetic Pesticide",
+    "category": "Pesticide",
+    "type": "Synthetic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 102,
+    "name": "EcoFarm Synthetic Pesticide",
+    "category": "Pesticide",
+    "type": "Synthetic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 103,
+    "name": "AgriBest Synthetic Pesticide",
+    "category": "Pesticide",
+    "type": "Synthetic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 104,
+    "name": "GreenLife Synthetic Pesticide",
+    "category": "Pesticide",
+    "type": "Synthetic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 105,
+    "name": "SoilBoost Synthetic Pesticide",
+    "category": "Pesticide",
+    "type": "Synthetic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 106,
+    "name": "PestAway Synthetic Pesticide",
+    "category": "Pesticide",
+    "type": "Synthetic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 107,
+    "name": "HarvestPro Synthetic Pesticide",
+    "category": "Pesticide",
+    "type": "Synthetic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 108,
+    "name": "VetCare Synthetic Pesticide",
+    "category": "Pesticide",
+    "type": "Synthetic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 109,
+    "name": "NutriFeed Synthetic Pesticide",
+    "category": "Pesticide",
+    "type": "Synthetic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 110,
+    "name": "GrowFast Synthetic Pesticide",
+    "category": "Pesticide",
+    "type": "Synthetic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 111,
+    "name": "NatureBest Synthetic Pesticide",
+    "category": "Pesticide",
+    "type": "Synthetic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 112,
+    "name": "ChemAgro Synthetic Pesticide",
+    "category": "Pesticide",
+    "type": "Synthetic",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 113,
+    "name": "FarmGrow Biological Pesticide",
+    "category": "Pesticide",
+    "type": "Biological",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 114,
+    "name": "CropSafe Biological Pesticide",
+    "category": "Pesticide",
+    "type": "Biological",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 115,
+    "name": "YieldMax Biological Pesticide",
+    "category": "Pesticide",
+    "type": "Biological",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 116,
+    "name": "EcoFarm Biological Pesticide",
+    "category": "Pesticide",
+    "type": "Biological",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 117,
+    "name": "AgriBest Biological Pesticide",
+    "category": "Pesticide",
+    "type": "Biological",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 118,
+    "name": "GreenLife Biological Pesticide",
+    "category": "Pesticide",
+    "type": "Biological",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 119,
+    "name": "SoilBoost Biological Pesticide",
+    "category": "Pesticide",
+    "type": "Biological",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 120,
+    "name": "PestAway Biological Pesticide",
+    "category": "Pesticide",
+    "type": "Biological",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 121,
+    "name": "HarvestPro Biological Pesticide",
+    "category": "Pesticide",
+    "type": "Biological",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 122,
+    "name": "VetCare Biological Pesticide",
+    "category": "Pesticide",
+    "type": "Biological",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 123,
+    "name": "NutriFeed Biological Pesticide",
+    "category": "Pesticide",
+    "type": "Biological",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 124,
+    "name": "GrowFast Biological Pesticide",
+    "category": "Pesticide",
+    "type": "Biological",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 125,
+    "name": "NatureBest Biological Pesticide",
+    "category": "Pesticide",
+    "type": "Biological",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 126,
+    "name": "ChemAgro Biological Pesticide",
+    "category": "Pesticide",
+    "type": "Biological",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 127,
+    "name": "FarmGrow Chemical Pesticide",
+    "category": "Pesticide",
+    "type": "Chemical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 128,
+    "name": "CropSafe Chemical Pesticide",
+    "category": "Pesticide",
+    "type": "Chemical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 129,
+    "name": "YieldMax Chemical Pesticide",
+    "category": "Pesticide",
+    "type": "Chemical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 130,
+    "name": "EcoFarm Chemical Pesticide",
+    "category": "Pesticide",
+    "type": "Chemical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 131,
+    "name": "AgriBest Chemical Pesticide",
+    "category": "Pesticide",
+    "type": "Chemical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 132,
+    "name": "GreenLife Chemical Pesticide",
+    "category": "Pesticide",
+    "type": "Chemical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 133,
+    "name": "SoilBoost Chemical Pesticide",
+    "category": "Pesticide",
+    "type": "Chemical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 134,
+    "name": "PestAway Chemical Pesticide",
+    "category": "Pesticide",
+    "type": "Chemical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 135,
+    "name": "HarvestPro Chemical Pesticide",
+    "category": "Pesticide",
+    "type": "Chemical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 136,
+    "name": "VetCare Chemical Pesticide",
+    "category": "Pesticide",
+    "type": "Chemical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 137,
+    "name": "NutriFeed Chemical Pesticide",
+    "category": "Pesticide",
+    "type": "Chemical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 138,
+    "name": "GrowFast Chemical Pesticide",
+    "category": "Pesticide",
+    "type": "Chemical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 139,
+    "name": "NatureBest Chemical Pesticide",
+    "category": "Pesticide",
+    "type": "Chemical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 140,
+    "name": "ChemAgro Chemical Pesticide",
+    "category": "Pesticide",
+    "type": "Chemical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 141,
+    "name": "FarmGrow Mineral Pesticide",
+    "category": "Pesticide",
+    "type": "Mineral",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 142,
+    "name": "CropSafe Mineral Pesticide",
+    "category": "Pesticide",
+    "type": "Mineral",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 143,
+    "name": "YieldMax Mineral Pesticide",
+    "category": "Pesticide",
+    "type": "Mineral",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 144,
+    "name": "EcoFarm Mineral Pesticide",
+    "category": "Pesticide",
+    "type": "Mineral",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 145,
+    "name": "AgriBest Mineral Pesticide",
+    "category": "Pesticide",
+    "type": "Mineral",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 146,
+    "name": "GreenLife Mineral Pesticide",
+    "category": "Pesticide",
+    "type": "Mineral",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 147,
+    "name": "SoilBoost Mineral Pesticide",
+    "category": "Pesticide",
+    "type": "Mineral",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 148,
+    "name": "PestAway Mineral Pesticide",
+    "category": "Pesticide",
+    "type": "Mineral",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 149,
+    "name": "HarvestPro Mineral Pesticide",
+    "category": "Pesticide",
+    "type": "Mineral",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 150,
+    "name": "VetCare Mineral Pesticide",
+    "category": "Pesticide",
+    "type": "Mineral",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 151,
+    "name": "NutriFeed Mineral Pesticide",
+    "category": "Pesticide",
+    "type": "Mineral",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 152,
+    "name": "GrowFast Mineral Pesticide",
+    "category": "Pesticide",
+    "type": "Mineral",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 153,
+    "name": "NatureBest Mineral Pesticide",
+    "category": "Pesticide",
+    "type": "Mineral",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 154,
+    "name": "ChemAgro Mineral Pesticide",
+    "category": "Pesticide",
+    "type": "Mineral",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 155,
+    "name": "FarmGrow Mechanical Pesticide",
+    "category": "Pesticide",
+    "type": "Mechanical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 156,
+    "name": "CropSafe Mechanical Pesticide",
+    "category": "Pesticide",
+    "type": "Mechanical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 157,
+    "name": "YieldMax Mechanical Pesticide",
+    "category": "Pesticide",
+    "type": "Mechanical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 158,
+    "name": "EcoFarm Mechanical Pesticide",
+    "category": "Pesticide",
+    "type": "Mechanical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 159,
+    "name": "AgriBest Mechanical Pesticide",
+    "category": "Pesticide",
+    "type": "Mechanical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 160,
+    "name": "GreenLife Mechanical Pesticide",
+    "category": "Pesticide",
+    "type": "Mechanical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 161,
+    "name": "SoilBoost Mechanical Pesticide",
+    "category": "Pesticide",
+    "type": "Mechanical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 162,
+    "name": "PestAway Mechanical Pesticide",
+    "category": "Pesticide",
+    "type": "Mechanical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 163,
+    "name": "HarvestPro Mechanical Pesticide",
+    "category": "Pesticide",
+    "type": "Mechanical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 164,
+    "name": "VetCare Mechanical Pesticide",
+    "category": "Pesticide",
+    "type": "Mechanical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 165,
+    "name": "NutriFeed Mechanical Pesticide",
+    "category": "Pesticide",
+    "type": "Mechanical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 166,
+    "name": "GrowFast Mechanical Pesticide",
+    "category": "Pesticide",
+    "type": "Mechanical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 167,
+    "name": "NatureBest Mechanical Pesticide",
+    "category": "Pesticide",
+    "type": "Mechanical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 168,
+    "name": "ChemAgro Mechanical Pesticide",
+    "category": "Pesticide",
+    "type": "Mechanical",
+    "usage": "Apply to improve pesticide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 169,
+    "name": "FarmGrow Organic Herbicide",
+    "category": "Herbicide",
+    "type": "Organic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 170,
+    "name": "CropSafe Organic Herbicide",
+    "category": "Herbicide",
+    "type": "Organic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 171,
+    "name": "YieldMax Organic Herbicide",
+    "category": "Herbicide",
+    "type": "Organic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 172,
+    "name": "EcoFarm Organic Herbicide",
+    "category": "Herbicide",
+    "type": "Organic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 173,
+    "name": "AgriBest Organic Herbicide",
+    "category": "Herbicide",
+    "type": "Organic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 174,
+    "name": "GreenLife Organic Herbicide",
+    "category": "Herbicide",
+    "type": "Organic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 175,
+    "name": "SoilBoost Organic Herbicide",
+    "category": "Herbicide",
+    "type": "Organic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 176,
+    "name": "PestAway Organic Herbicide",
+    "category": "Herbicide",
+    "type": "Organic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 177,
+    "name": "HarvestPro Organic Herbicide",
+    "category": "Herbicide",
+    "type": "Organic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 178,
+    "name": "VetCare Organic Herbicide",
+    "category": "Herbicide",
+    "type": "Organic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 179,
+    "name": "NutriFeed Organic Herbicide",
+    "category": "Herbicide",
+    "type": "Organic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 180,
+    "name": "GrowFast Organic Herbicide",
+    "category": "Herbicide",
+    "type": "Organic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 181,
+    "name": "NatureBest Organic Herbicide",
+    "category": "Herbicide",
+    "type": "Organic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 182,
+    "name": "ChemAgro Organic Herbicide",
+    "category": "Herbicide",
+    "type": "Organic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 183,
+    "name": "FarmGrow Synthetic Herbicide",
+    "category": "Herbicide",
+    "type": "Synthetic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 184,
+    "name": "CropSafe Synthetic Herbicide",
+    "category": "Herbicide",
+    "type": "Synthetic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 185,
+    "name": "YieldMax Synthetic Herbicide",
+    "category": "Herbicide",
+    "type": "Synthetic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 186,
+    "name": "EcoFarm Synthetic Herbicide",
+    "category": "Herbicide",
+    "type": "Synthetic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 187,
+    "name": "AgriBest Synthetic Herbicide",
+    "category": "Herbicide",
+    "type": "Synthetic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 188,
+    "name": "GreenLife Synthetic Herbicide",
+    "category": "Herbicide",
+    "type": "Synthetic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 189,
+    "name": "SoilBoost Synthetic Herbicide",
+    "category": "Herbicide",
+    "type": "Synthetic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 190,
+    "name": "PestAway Synthetic Herbicide",
+    "category": "Herbicide",
+    "type": "Synthetic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 191,
+    "name": "HarvestPro Synthetic Herbicide",
+    "category": "Herbicide",
+    "type": "Synthetic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 192,
+    "name": "VetCare Synthetic Herbicide",
+    "category": "Herbicide",
+    "type": "Synthetic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 193,
+    "name": "NutriFeed Synthetic Herbicide",
+    "category": "Herbicide",
+    "type": "Synthetic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 194,
+    "name": "GrowFast Synthetic Herbicide",
+    "category": "Herbicide",
+    "type": "Synthetic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 195,
+    "name": "NatureBest Synthetic Herbicide",
+    "category": "Herbicide",
+    "type": "Synthetic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 196,
+    "name": "ChemAgro Synthetic Herbicide",
+    "category": "Herbicide",
+    "type": "Synthetic",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 197,
+    "name": "FarmGrow Biological Herbicide",
+    "category": "Herbicide",
+    "type": "Biological",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 198,
+    "name": "CropSafe Biological Herbicide",
+    "category": "Herbicide",
+    "type": "Biological",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 199,
+    "name": "YieldMax Biological Herbicide",
+    "category": "Herbicide",
+    "type": "Biological",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 200,
+    "name": "EcoFarm Biological Herbicide",
+    "category": "Herbicide",
+    "type": "Biological",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 201,
+    "name": "AgriBest Biological Herbicide",
+    "category": "Herbicide",
+    "type": "Biological",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 202,
+    "name": "GreenLife Biological Herbicide",
+    "category": "Herbicide",
+    "type": "Biological",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 203,
+    "name": "SoilBoost Biological Herbicide",
+    "category": "Herbicide",
+    "type": "Biological",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 204,
+    "name": "PestAway Biological Herbicide",
+    "category": "Herbicide",
+    "type": "Biological",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 205,
+    "name": "HarvestPro Biological Herbicide",
+    "category": "Herbicide",
+    "type": "Biological",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 206,
+    "name": "VetCare Biological Herbicide",
+    "category": "Herbicide",
+    "type": "Biological",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 207,
+    "name": "NutriFeed Biological Herbicide",
+    "category": "Herbicide",
+    "type": "Biological",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 208,
+    "name": "GrowFast Biological Herbicide",
+    "category": "Herbicide",
+    "type": "Biological",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 209,
+    "name": "NatureBest Biological Herbicide",
+    "category": "Herbicide",
+    "type": "Biological",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 210,
+    "name": "ChemAgro Biological Herbicide",
+    "category": "Herbicide",
+    "type": "Biological",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 211,
+    "name": "FarmGrow Chemical Herbicide",
+    "category": "Herbicide",
+    "type": "Chemical",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 212,
+    "name": "CropSafe Chemical Herbicide",
+    "category": "Herbicide",
+    "type": "Chemical",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 213,
+    "name": "YieldMax Chemical Herbicide",
+    "category": "Herbicide",
+    "type": "Chemical",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 214,
+    "name": "EcoFarm Chemical Herbicide",
+    "category": "Herbicide",
+    "type": "Chemical",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 215,
+    "name": "AgriBest Chemical Herbicide",
+    "category": "Herbicide",
+    "type": "Chemical",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 216,
+    "name": "GreenLife Chemical Herbicide",
+    "category": "Herbicide",
+    "type": "Chemical",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 217,
+    "name": "SoilBoost Chemical Herbicide",
+    "category": "Herbicide",
+    "type": "Chemical",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 218,
+    "name": "PestAway Chemical Herbicide",
+    "category": "Herbicide",
+    "type": "Chemical",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 219,
+    "name": "HarvestPro Chemical Herbicide",
+    "category": "Herbicide",
+    "type": "Chemical",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 220,
+    "name": "VetCare Chemical Herbicide",
+    "category": "Herbicide",
+    "type": "Chemical",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 221,
+    "name": "NutriFeed Chemical Herbicide",
+    "category": "Herbicide",
+    "type": "Chemical",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 222,
+    "name": "GrowFast Chemical Herbicide",
+    "category": "Herbicide",
+    "type": "Chemical",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 223,
+    "name": "NatureBest Chemical Herbicide",
+    "category": "Herbicide",
+    "type": "Chemical",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 224,
+    "name": "ChemAgro Chemical Herbicide",
+    "category": "Herbicide",
+    "type": "Chemical",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 225,
+    "name": "FarmGrow Mineral Herbicide",
+    "category": "Herbicide",
+    "type": "Mineral",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 226,
+    "name": "CropSafe Mineral Herbicide",
+    "category": "Herbicide",
+    "type": "Mineral",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 227,
+    "name": "YieldMax Mineral Herbicide",
+    "category": "Herbicide",
+    "type": "Mineral",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 228,
+    "name": "EcoFarm Mineral Herbicide",
+    "category": "Herbicide",
+    "type": "Mineral",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 229,
+    "name": "AgriBest Mineral Herbicide",
+    "category": "Herbicide",
+    "type": "Mineral",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 230,
+    "name": "GreenLife Mineral Herbicide",
+    "category": "Herbicide",
+    "type": "Mineral",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 231,
+    "name": "SoilBoost Mineral Herbicide",
+    "category": "Herbicide",
+    "type": "Mineral",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 232,
+    "name": "PestAway Mineral Herbicide",
+    "category": "Herbicide",
+    "type": "Mineral",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 233,
+    "name": "HarvestPro Mineral Herbicide",
+    "category": "Herbicide",
+    "type": "Mineral",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 234,
+    "name": "VetCare Mineral Herbicide",
+    "category": "Herbicide",
+    "type": "Mineral",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 235,
+    "name": "NutriFeed Mineral Herbicide",
+    "category": "Herbicide",
+    "type": "Mineral",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 236,
+    "name": "GrowFast Mineral Herbicide",
+    "category": "Herbicide",
+    "type": "Mineral",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 237,
+    "name": "NatureBest Mineral Herbicide",
+    "category": "Herbicide",
+    "type": "Mineral",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 238,
+    "name": "ChemAgro Mineral Herbicide",
+    "category": "Herbicide",
+    "type": "Mineral",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 239,
+    "name": "FarmGrow Mechanical Herbicide",
+    "category": "Herbicide",
+    "type": "Mechanical",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 240,
+    "name": "CropSafe Mechanical Herbicide",
+    "category": "Herbicide",
+    "type": "Mechanical",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 241,
+    "name": "YieldMax Mechanical Herbicide",
+    "category": "Herbicide",
+    "type": "Mechanical",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 242,
+    "name": "EcoFarm Mechanical Herbicide",
+    "category": "Herbicide",
+    "type": "Mechanical",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 243,
+    "name": "AgriBest Mechanical Herbicide",
+    "category": "Herbicide",
+    "type": "Mechanical",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 244,
+    "name": "GreenLife Mechanical Herbicide",
+    "category": "Herbicide",
+    "type": "Mechanical",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 245,
+    "name": "SoilBoost Mechanical Herbicide",
+    "category": "Herbicide",
+    "type": "Mechanical",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 246,
+    "name": "PestAway Mechanical Herbicide",
+    "category": "Herbicide",
+    "type": "Mechanical",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 247,
+    "name": "HarvestPro Mechanical Herbicide",
+    "category": "Herbicide",
+    "type": "Mechanical",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 248,
+    "name": "VetCare Mechanical Herbicide",
+    "category": "Herbicide",
+    "type": "Mechanical",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 249,
+    "name": "NutriFeed Mechanical Herbicide",
+    "category": "Herbicide",
+    "type": "Mechanical",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  },
+  {
+    "id": 250,
+    "name": "GrowFast Mechanical Herbicide",
+    "category": "Herbicide",
+    "type": "Mechanical",
+    "usage": "Apply to improve herbicide efficiency.",
+    "method_of_administration": "Foliar Spray",
+    "safety": "Wear protective gear when handling."
+  }
+]

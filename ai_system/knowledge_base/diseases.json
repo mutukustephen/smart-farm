@@ -1,0 +1,2252 @@
+[
+  {
+    "id": 1,
+    "name": "Tomato Early Blight",
+    "crop": "Tomato",
+    "symptoms": "Yellowing leaves, blight spots, reduced yield.",
+    "cause": "Fungal (Alternaria solani)",
+    "treatment": "Apply appropriate fungicide for Tomato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 2,
+    "name": "Maize Lethal Necrosis",
+    "crop": "Maize",
+    "symptoms": "Yellowing leaves, wilt spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Tomato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 3,
+    "name": "Coffee Berry Disease",
+    "crop": "Coffee",
+    "symptoms": "Yellowing leaves, rot spots, reduced yield.",
+    "cause": "Fungal (Colletotrichum kahawae)",
+    "treatment": "Apply appropriate fungicide for Tomato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 4,
+    "name": "Potato Late Blight",
+    "crop": "Potato",
+    "symptoms": "Yellowing leaves, rust spots, reduced yield.",
+    "cause": "Fungal (Phytophthora infestans)",
+    "treatment": "Apply appropriate fungicide for Tomato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 5,
+    "name": "Banana Xanthomonas Wilt",
+    "crop": "Banana",
+    "symptoms": "Yellowing leaves, spot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Tomato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 6,
+    "name": "Mango Anthracnose",
+    "crop": "Mango",
+    "symptoms": "Yellowing leaves, mildew spots, reduced yield.",
+    "cause": "Fungal (Colletotrichum gloeosporioides)",
+    "treatment": "Apply appropriate fungicide for Tomato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 7,
+    "name": "Avocado Root Rot",
+    "crop": "Avocado",
+    "symptoms": "Yellowing leaves, mosaic spots, reduced yield.",
+    "cause": "Fungal (Phytophthora cinnamomi)",
+    "treatment": "Apply appropriate fungicide for Tomato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 8,
+    "name": "Papaya Ringspot",
+    "crop": "Papaya",
+    "symptoms": "Yellowing leaves, streak spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Tomato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 9,
+    "name": "Cashew Powdery Mildew",
+    "crop": "Cashew",
+    "symptoms": "Yellowing leaves, smut spots, reduced yield.",
+    "cause": "Fungal (Oidium anacardii)",
+    "treatment": "Apply appropriate fungicide for Tomato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 10,
+    "name": "Tomato Canker",
+    "crop": "Tomato",
+    "symptoms": "Yellowing leaves, canker spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Tomato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 11,
+    "name": "Tomato Scab",
+    "crop": "Tomato",
+    "symptoms": "Yellowing leaves, scab spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Tomato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 12,
+    "name": "Tomato Curl",
+    "crop": "Tomato",
+    "symptoms": "Yellowing leaves, curl spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Tomato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 13,
+    "name": "Tomato Anthracnose",
+    "crop": "Tomato",
+    "symptoms": "Yellowing leaves, anthracnose spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Tomato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 14,
+    "name": "Tomato Dieback",
+    "crop": "Tomato",
+    "symptoms": "Yellowing leaves, dieback spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Tomato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 15,
+    "name": "Tomato Leaf Spot",
+    "crop": "Tomato",
+    "symptoms": "Yellowing leaves, leaf spot spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Tomato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 16,
+    "name": "Tomato Root Rot",
+    "crop": "Tomato",
+    "symptoms": "Yellowing leaves, root rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Tomato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 17,
+    "name": "Tomato Stem Rot",
+    "crop": "Tomato",
+    "symptoms": "Yellowing leaves, stem rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Tomato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 18,
+    "name": "Tomato Fruit Rot",
+    "crop": "Tomato",
+    "symptoms": "Yellowing leaves, fruit rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Tomato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 19,
+    "name": "Tomato Downy Mildew",
+    "crop": "Tomato",
+    "symptoms": "Yellowing leaves, downy mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Tomato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 20,
+    "name": "Tomato Powdery Mildew",
+    "crop": "Tomato",
+    "symptoms": "Yellowing leaves, powdery mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Tomato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 21,
+    "name": "Maize Blight",
+    "crop": "Maize",
+    "symptoms": "Yellowing leaves, blight spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Maize or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 22,
+    "name": "Maize Wilt",
+    "crop": "Maize",
+    "symptoms": "Yellowing leaves, wilt spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Maize or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 23,
+    "name": "Maize Rot",
+    "crop": "Maize",
+    "symptoms": "Yellowing leaves, rot spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Maize or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 24,
+    "name": "Maize Rust",
+    "crop": "Maize",
+    "symptoms": "Yellowing leaves, rust spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Maize or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 25,
+    "name": "Maize Spot",
+    "crop": "Maize",
+    "symptoms": "Yellowing leaves, spot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Maize or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 26,
+    "name": "Maize Mildew",
+    "crop": "Maize",
+    "symptoms": "Yellowing leaves, mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Maize or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 27,
+    "name": "Maize Mosaic",
+    "crop": "Maize",
+    "symptoms": "Yellowing leaves, mosaic spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Maize or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 28,
+    "name": "Maize Streak",
+    "crop": "Maize",
+    "symptoms": "Yellowing leaves, streak spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Maize or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 29,
+    "name": "Maize Smut",
+    "crop": "Maize",
+    "symptoms": "Yellowing leaves, smut spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Maize or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 30,
+    "name": "Maize Canker",
+    "crop": "Maize",
+    "symptoms": "Yellowing leaves, canker spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Maize or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 31,
+    "name": "Maize Scab",
+    "crop": "Maize",
+    "symptoms": "Yellowing leaves, scab spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Maize or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 32,
+    "name": "Maize Curl",
+    "crop": "Maize",
+    "symptoms": "Yellowing leaves, curl spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Maize or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 33,
+    "name": "Maize Anthracnose",
+    "crop": "Maize",
+    "symptoms": "Yellowing leaves, anthracnose spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Maize or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 34,
+    "name": "Maize Dieback",
+    "crop": "Maize",
+    "symptoms": "Yellowing leaves, dieback spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Maize or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 35,
+    "name": "Maize Leaf Spot",
+    "crop": "Maize",
+    "symptoms": "Yellowing leaves, leaf spot spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Maize or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 36,
+    "name": "Maize Root Rot",
+    "crop": "Maize",
+    "symptoms": "Yellowing leaves, root rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Maize or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 37,
+    "name": "Maize Stem Rot",
+    "crop": "Maize",
+    "symptoms": "Yellowing leaves, stem rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Maize or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 38,
+    "name": "Maize Fruit Rot",
+    "crop": "Maize",
+    "symptoms": "Yellowing leaves, fruit rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Maize or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 39,
+    "name": "Maize Downy Mildew",
+    "crop": "Maize",
+    "symptoms": "Yellowing leaves, downy mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Maize or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 40,
+    "name": "Maize Powdery Mildew",
+    "crop": "Maize",
+    "symptoms": "Yellowing leaves, powdery mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Maize or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 41,
+    "name": "Potato Blight",
+    "crop": "Potato",
+    "symptoms": "Yellowing leaves, blight spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Potato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 42,
+    "name": "Potato Wilt",
+    "crop": "Potato",
+    "symptoms": "Yellowing leaves, wilt spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Potato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 43,
+    "name": "Potato Rot",
+    "crop": "Potato",
+    "symptoms": "Yellowing leaves, rot spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Potato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 44,
+    "name": "Potato Rust",
+    "crop": "Potato",
+    "symptoms": "Yellowing leaves, rust spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Potato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 45,
+    "name": "Potato Spot",
+    "crop": "Potato",
+    "symptoms": "Yellowing leaves, spot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Potato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 46,
+    "name": "Potato Mildew",
+    "crop": "Potato",
+    "symptoms": "Yellowing leaves, mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Potato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 47,
+    "name": "Potato Mosaic",
+    "crop": "Potato",
+    "symptoms": "Yellowing leaves, mosaic spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Potato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 48,
+    "name": "Potato Streak",
+    "crop": "Potato",
+    "symptoms": "Yellowing leaves, streak spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Potato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 49,
+    "name": "Potato Smut",
+    "crop": "Potato",
+    "symptoms": "Yellowing leaves, smut spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Potato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 50,
+    "name": "Potato Canker",
+    "crop": "Potato",
+    "symptoms": "Yellowing leaves, canker spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Potato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 51,
+    "name": "Potato Scab",
+    "crop": "Potato",
+    "symptoms": "Yellowing leaves, scab spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Potato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 52,
+    "name": "Potato Curl",
+    "crop": "Potato",
+    "symptoms": "Yellowing leaves, curl spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Potato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 53,
+    "name": "Potato Anthracnose",
+    "crop": "Potato",
+    "symptoms": "Yellowing leaves, anthracnose spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Potato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 54,
+    "name": "Potato Dieback",
+    "crop": "Potato",
+    "symptoms": "Yellowing leaves, dieback spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Potato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 55,
+    "name": "Potato Leaf Spot",
+    "crop": "Potato",
+    "symptoms": "Yellowing leaves, leaf spot spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Potato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 56,
+    "name": "Potato Root Rot",
+    "crop": "Potato",
+    "symptoms": "Yellowing leaves, root rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Potato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 57,
+    "name": "Potato Stem Rot",
+    "crop": "Potato",
+    "symptoms": "Yellowing leaves, stem rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Potato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 58,
+    "name": "Potato Fruit Rot",
+    "crop": "Potato",
+    "symptoms": "Yellowing leaves, fruit rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Potato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 59,
+    "name": "Potato Downy Mildew",
+    "crop": "Potato",
+    "symptoms": "Yellowing leaves, downy mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Potato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 60,
+    "name": "Potato Powdery Mildew",
+    "crop": "Potato",
+    "symptoms": "Yellowing leaves, powdery mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Potato or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 61,
+    "name": "Wheat Blight",
+    "crop": "Wheat",
+    "symptoms": "Yellowing leaves, blight spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Wheat or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 62,
+    "name": "Wheat Wilt",
+    "crop": "Wheat",
+    "symptoms": "Yellowing leaves, wilt spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Wheat or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 63,
+    "name": "Wheat Rot",
+    "crop": "Wheat",
+    "symptoms": "Yellowing leaves, rot spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Wheat or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 64,
+    "name": "Wheat Rust",
+    "crop": "Wheat",
+    "symptoms": "Yellowing leaves, rust spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Wheat or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 65,
+    "name": "Wheat Spot",
+    "crop": "Wheat",
+    "symptoms": "Yellowing leaves, spot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Wheat or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 66,
+    "name": "Wheat Mildew",
+    "crop": "Wheat",
+    "symptoms": "Yellowing leaves, mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Wheat or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 67,
+    "name": "Wheat Mosaic",
+    "crop": "Wheat",
+    "symptoms": "Yellowing leaves, mosaic spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Wheat or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 68,
+    "name": "Wheat Streak",
+    "crop": "Wheat",
+    "symptoms": "Yellowing leaves, streak spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Wheat or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 69,
+    "name": "Wheat Smut",
+    "crop": "Wheat",
+    "symptoms": "Yellowing leaves, smut spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Wheat or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 70,
+    "name": "Wheat Canker",
+    "crop": "Wheat",
+    "symptoms": "Yellowing leaves, canker spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Wheat or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 71,
+    "name": "Wheat Scab",
+    "crop": "Wheat",
+    "symptoms": "Yellowing leaves, scab spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Wheat or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 72,
+    "name": "Wheat Curl",
+    "crop": "Wheat",
+    "symptoms": "Yellowing leaves, curl spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Wheat or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 73,
+    "name": "Wheat Anthracnose",
+    "crop": "Wheat",
+    "symptoms": "Yellowing leaves, anthracnose spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Wheat or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 74,
+    "name": "Wheat Dieback",
+    "crop": "Wheat",
+    "symptoms": "Yellowing leaves, dieback spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Wheat or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 75,
+    "name": "Wheat Leaf Spot",
+    "crop": "Wheat",
+    "symptoms": "Yellowing leaves, leaf spot spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Wheat or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 76,
+    "name": "Wheat Root Rot",
+    "crop": "Wheat",
+    "symptoms": "Yellowing leaves, root rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Wheat or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 77,
+    "name": "Wheat Stem Rot",
+    "crop": "Wheat",
+    "symptoms": "Yellowing leaves, stem rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Wheat or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 78,
+    "name": "Wheat Fruit Rot",
+    "crop": "Wheat",
+    "symptoms": "Yellowing leaves, fruit rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Wheat or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 79,
+    "name": "Wheat Downy Mildew",
+    "crop": "Wheat",
+    "symptoms": "Yellowing leaves, downy mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Wheat or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 80,
+    "name": "Wheat Powdery Mildew",
+    "crop": "Wheat",
+    "symptoms": "Yellowing leaves, powdery mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Wheat or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 81,
+    "name": "Rice Blight",
+    "crop": "Rice",
+    "symptoms": "Yellowing leaves, blight spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Rice or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 82,
+    "name": "Rice Wilt",
+    "crop": "Rice",
+    "symptoms": "Yellowing leaves, wilt spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Rice or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 83,
+    "name": "Rice Rot",
+    "crop": "Rice",
+    "symptoms": "Yellowing leaves, rot spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Rice or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 84,
+    "name": "Rice Rust",
+    "crop": "Rice",
+    "symptoms": "Yellowing leaves, rust spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Rice or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 85,
+    "name": "Rice Spot",
+    "crop": "Rice",
+    "symptoms": "Yellowing leaves, spot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Rice or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 86,
+    "name": "Rice Mildew",
+    "crop": "Rice",
+    "symptoms": "Yellowing leaves, mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Rice or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 87,
+    "name": "Rice Mosaic",
+    "crop": "Rice",
+    "symptoms": "Yellowing leaves, mosaic spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Rice or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 88,
+    "name": "Rice Streak",
+    "crop": "Rice",
+    "symptoms": "Yellowing leaves, streak spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Rice or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 89,
+    "name": "Rice Smut",
+    "crop": "Rice",
+    "symptoms": "Yellowing leaves, smut spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Rice or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 90,
+    "name": "Rice Canker",
+    "crop": "Rice",
+    "symptoms": "Yellowing leaves, canker spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Rice or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 91,
+    "name": "Rice Scab",
+    "crop": "Rice",
+    "symptoms": "Yellowing leaves, scab spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Rice or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 92,
+    "name": "Rice Curl",
+    "crop": "Rice",
+    "symptoms": "Yellowing leaves, curl spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Rice or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 93,
+    "name": "Rice Anthracnose",
+    "crop": "Rice",
+    "symptoms": "Yellowing leaves, anthracnose spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Rice or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 94,
+    "name": "Rice Dieback",
+    "crop": "Rice",
+    "symptoms": "Yellowing leaves, dieback spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Rice or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 95,
+    "name": "Rice Leaf Spot",
+    "crop": "Rice",
+    "symptoms": "Yellowing leaves, leaf spot spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Rice or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 96,
+    "name": "Rice Root Rot",
+    "crop": "Rice",
+    "symptoms": "Yellowing leaves, root rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Rice or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 97,
+    "name": "Rice Stem Rot",
+    "crop": "Rice",
+    "symptoms": "Yellowing leaves, stem rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Rice or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 98,
+    "name": "Rice Fruit Rot",
+    "crop": "Rice",
+    "symptoms": "Yellowing leaves, fruit rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Rice or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 99,
+    "name": "Rice Downy Mildew",
+    "crop": "Rice",
+    "symptoms": "Yellowing leaves, downy mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Rice or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 100,
+    "name": "Rice Powdery Mildew",
+    "crop": "Rice",
+    "symptoms": "Yellowing leaves, powdery mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Rice or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 101,
+    "name": "Coffee Blight",
+    "crop": "Coffee",
+    "symptoms": "Yellowing leaves, blight spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Coffee or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 102,
+    "name": "Coffee Wilt",
+    "crop": "Coffee",
+    "symptoms": "Yellowing leaves, wilt spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Coffee or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 103,
+    "name": "Coffee Rot",
+    "crop": "Coffee",
+    "symptoms": "Yellowing leaves, rot spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Coffee or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 104,
+    "name": "Coffee Rust",
+    "crop": "Coffee",
+    "symptoms": "Yellowing leaves, rust spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Coffee or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 105,
+    "name": "Coffee Spot",
+    "crop": "Coffee",
+    "symptoms": "Yellowing leaves, spot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Coffee or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 106,
+    "name": "Coffee Mildew",
+    "crop": "Coffee",
+    "symptoms": "Yellowing leaves, mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Coffee or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 107,
+    "name": "Coffee Mosaic",
+    "crop": "Coffee",
+    "symptoms": "Yellowing leaves, mosaic spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Coffee or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 108,
+    "name": "Coffee Streak",
+    "crop": "Coffee",
+    "symptoms": "Yellowing leaves, streak spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Coffee or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 109,
+    "name": "Coffee Smut",
+    "crop": "Coffee",
+    "symptoms": "Yellowing leaves, smut spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Coffee or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 110,
+    "name": "Coffee Canker",
+    "crop": "Coffee",
+    "symptoms": "Yellowing leaves, canker spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Coffee or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 111,
+    "name": "Coffee Scab",
+    "crop": "Coffee",
+    "symptoms": "Yellowing leaves, scab spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Coffee or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 112,
+    "name": "Coffee Curl",
+    "crop": "Coffee",
+    "symptoms": "Yellowing leaves, curl spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Coffee or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 113,
+    "name": "Coffee Anthracnose",
+    "crop": "Coffee",
+    "symptoms": "Yellowing leaves, anthracnose spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Coffee or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 114,
+    "name": "Coffee Dieback",
+    "crop": "Coffee",
+    "symptoms": "Yellowing leaves, dieback spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Coffee or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 115,
+    "name": "Coffee Leaf Spot",
+    "crop": "Coffee",
+    "symptoms": "Yellowing leaves, leaf spot spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Coffee or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 116,
+    "name": "Coffee Root Rot",
+    "crop": "Coffee",
+    "symptoms": "Yellowing leaves, root rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Coffee or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 117,
+    "name": "Coffee Stem Rot",
+    "crop": "Coffee",
+    "symptoms": "Yellowing leaves, stem rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Coffee or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 118,
+    "name": "Coffee Fruit Rot",
+    "crop": "Coffee",
+    "symptoms": "Yellowing leaves, fruit rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Coffee or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 119,
+    "name": "Coffee Downy Mildew",
+    "crop": "Coffee",
+    "symptoms": "Yellowing leaves, downy mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Coffee or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 120,
+    "name": "Coffee Powdery Mildew",
+    "crop": "Coffee",
+    "symptoms": "Yellowing leaves, powdery mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Coffee or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 121,
+    "name": "Tea Blight",
+    "crop": "Tea",
+    "symptoms": "Yellowing leaves, blight spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Tea or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 122,
+    "name": "Tea Wilt",
+    "crop": "Tea",
+    "symptoms": "Yellowing leaves, wilt spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Tea or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 123,
+    "name": "Tea Rot",
+    "crop": "Tea",
+    "symptoms": "Yellowing leaves, rot spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Tea or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 124,
+    "name": "Tea Rust",
+    "crop": "Tea",
+    "symptoms": "Yellowing leaves, rust spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Tea or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 125,
+    "name": "Tea Spot",
+    "crop": "Tea",
+    "symptoms": "Yellowing leaves, spot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Tea or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 126,
+    "name": "Tea Mildew",
+    "crop": "Tea",
+    "symptoms": "Yellowing leaves, mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Tea or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 127,
+    "name": "Tea Mosaic",
+    "crop": "Tea",
+    "symptoms": "Yellowing leaves, mosaic spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Tea or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 128,
+    "name": "Tea Streak",
+    "crop": "Tea",
+    "symptoms": "Yellowing leaves, streak spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Tea or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 129,
+    "name": "Tea Smut",
+    "crop": "Tea",
+    "symptoms": "Yellowing leaves, smut spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Tea or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 130,
+    "name": "Tea Canker",
+    "crop": "Tea",
+    "symptoms": "Yellowing leaves, canker spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Tea or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 131,
+    "name": "Tea Scab",
+    "crop": "Tea",
+    "symptoms": "Yellowing leaves, scab spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Tea or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 132,
+    "name": "Tea Curl",
+    "crop": "Tea",
+    "symptoms": "Yellowing leaves, curl spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Tea or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 133,
+    "name": "Tea Anthracnose",
+    "crop": "Tea",
+    "symptoms": "Yellowing leaves, anthracnose spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Tea or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 134,
+    "name": "Tea Dieback",
+    "crop": "Tea",
+    "symptoms": "Yellowing leaves, dieback spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Tea or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 135,
+    "name": "Tea Leaf Spot",
+    "crop": "Tea",
+    "symptoms": "Yellowing leaves, leaf spot spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Tea or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 136,
+    "name": "Tea Root Rot",
+    "crop": "Tea",
+    "symptoms": "Yellowing leaves, root rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Tea or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 137,
+    "name": "Tea Stem Rot",
+    "crop": "Tea",
+    "symptoms": "Yellowing leaves, stem rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Tea or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 138,
+    "name": "Tea Fruit Rot",
+    "crop": "Tea",
+    "symptoms": "Yellowing leaves, fruit rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Tea or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 139,
+    "name": "Tea Downy Mildew",
+    "crop": "Tea",
+    "symptoms": "Yellowing leaves, downy mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Tea or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 140,
+    "name": "Tea Powdery Mildew",
+    "crop": "Tea",
+    "symptoms": "Yellowing leaves, powdery mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Tea or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 141,
+    "name": "Cotton Blight",
+    "crop": "Cotton",
+    "symptoms": "Yellowing leaves, blight spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Cotton or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 142,
+    "name": "Cotton Wilt",
+    "crop": "Cotton",
+    "symptoms": "Yellowing leaves, wilt spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Cotton or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 143,
+    "name": "Cotton Rot",
+    "crop": "Cotton",
+    "symptoms": "Yellowing leaves, rot spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Cotton or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 144,
+    "name": "Cotton Rust",
+    "crop": "Cotton",
+    "symptoms": "Yellowing leaves, rust spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Cotton or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 145,
+    "name": "Cotton Spot",
+    "crop": "Cotton",
+    "symptoms": "Yellowing leaves, spot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Cotton or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 146,
+    "name": "Cotton Mildew",
+    "crop": "Cotton",
+    "symptoms": "Yellowing leaves, mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Cotton or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 147,
+    "name": "Cotton Mosaic",
+    "crop": "Cotton",
+    "symptoms": "Yellowing leaves, mosaic spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Cotton or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 148,
+    "name": "Cotton Streak",
+    "crop": "Cotton",
+    "symptoms": "Yellowing leaves, streak spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Cotton or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 149,
+    "name": "Cotton Smut",
+    "crop": "Cotton",
+    "symptoms": "Yellowing leaves, smut spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Cotton or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 150,
+    "name": "Cotton Canker",
+    "crop": "Cotton",
+    "symptoms": "Yellowing leaves, canker spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Cotton or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 151,
+    "name": "Cotton Scab",
+    "crop": "Cotton",
+    "symptoms": "Yellowing leaves, scab spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Cotton or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 152,
+    "name": "Cotton Curl",
+    "crop": "Cotton",
+    "symptoms": "Yellowing leaves, curl spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Cotton or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 153,
+    "name": "Cotton Anthracnose",
+    "crop": "Cotton",
+    "symptoms": "Yellowing leaves, anthracnose spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Cotton or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 154,
+    "name": "Cotton Dieback",
+    "crop": "Cotton",
+    "symptoms": "Yellowing leaves, dieback spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Cotton or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 155,
+    "name": "Cotton Leaf Spot",
+    "crop": "Cotton",
+    "symptoms": "Yellowing leaves, leaf spot spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Cotton or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 156,
+    "name": "Cotton Root Rot",
+    "crop": "Cotton",
+    "symptoms": "Yellowing leaves, root rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Cotton or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 157,
+    "name": "Cotton Stem Rot",
+    "crop": "Cotton",
+    "symptoms": "Yellowing leaves, stem rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Cotton or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 158,
+    "name": "Cotton Fruit Rot",
+    "crop": "Cotton",
+    "symptoms": "Yellowing leaves, fruit rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Cotton or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 159,
+    "name": "Cotton Downy Mildew",
+    "crop": "Cotton",
+    "symptoms": "Yellowing leaves, downy mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Cotton or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 160,
+    "name": "Cotton Powdery Mildew",
+    "crop": "Cotton",
+    "symptoms": "Yellowing leaves, powdery mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Cotton or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 161,
+    "name": "Sugarcane Blight",
+    "crop": "Sugarcane",
+    "symptoms": "Yellowing leaves, blight spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Sugarcane or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 162,
+    "name": "Sugarcane Wilt",
+    "crop": "Sugarcane",
+    "symptoms": "Yellowing leaves, wilt spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Sugarcane or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 163,
+    "name": "Sugarcane Rot",
+    "crop": "Sugarcane",
+    "symptoms": "Yellowing leaves, rot spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Sugarcane or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 164,
+    "name": "Sugarcane Rust",
+    "crop": "Sugarcane",
+    "symptoms": "Yellowing leaves, rust spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Sugarcane or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 165,
+    "name": "Sugarcane Spot",
+    "crop": "Sugarcane",
+    "symptoms": "Yellowing leaves, spot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Sugarcane or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 166,
+    "name": "Sugarcane Mildew",
+    "crop": "Sugarcane",
+    "symptoms": "Yellowing leaves, mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Sugarcane or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 167,
+    "name": "Sugarcane Mosaic",
+    "crop": "Sugarcane",
+    "symptoms": "Yellowing leaves, mosaic spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Sugarcane or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 168,
+    "name": "Sugarcane Streak",
+    "crop": "Sugarcane",
+    "symptoms": "Yellowing leaves, streak spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Sugarcane or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 169,
+    "name": "Sugarcane Smut",
+    "crop": "Sugarcane",
+    "symptoms": "Yellowing leaves, smut spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Sugarcane or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 170,
+    "name": "Sugarcane Canker",
+    "crop": "Sugarcane",
+    "symptoms": "Yellowing leaves, canker spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Sugarcane or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 171,
+    "name": "Sugarcane Scab",
+    "crop": "Sugarcane",
+    "symptoms": "Yellowing leaves, scab spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Sugarcane or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 172,
+    "name": "Sugarcane Curl",
+    "crop": "Sugarcane",
+    "symptoms": "Yellowing leaves, curl spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Sugarcane or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 173,
+    "name": "Sugarcane Anthracnose",
+    "crop": "Sugarcane",
+    "symptoms": "Yellowing leaves, anthracnose spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Sugarcane or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 174,
+    "name": "Sugarcane Dieback",
+    "crop": "Sugarcane",
+    "symptoms": "Yellowing leaves, dieback spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Sugarcane or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 175,
+    "name": "Sugarcane Leaf Spot",
+    "crop": "Sugarcane",
+    "symptoms": "Yellowing leaves, leaf spot spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Sugarcane or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 176,
+    "name": "Sugarcane Root Rot",
+    "crop": "Sugarcane",
+    "symptoms": "Yellowing leaves, root rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Sugarcane or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 177,
+    "name": "Sugarcane Stem Rot",
+    "crop": "Sugarcane",
+    "symptoms": "Yellowing leaves, stem rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Sugarcane or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 178,
+    "name": "Sugarcane Fruit Rot",
+    "crop": "Sugarcane",
+    "symptoms": "Yellowing leaves, fruit rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Sugarcane or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 179,
+    "name": "Sugarcane Downy Mildew",
+    "crop": "Sugarcane",
+    "symptoms": "Yellowing leaves, downy mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Sugarcane or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 180,
+    "name": "Sugarcane Powdery Mildew",
+    "crop": "Sugarcane",
+    "symptoms": "Yellowing leaves, powdery mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Sugarcane or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 181,
+    "name": "Banana Blight",
+    "crop": "Banana",
+    "symptoms": "Yellowing leaves, blight spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Banana or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 182,
+    "name": "Banana Wilt",
+    "crop": "Banana",
+    "symptoms": "Yellowing leaves, wilt spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Banana or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 183,
+    "name": "Banana Rot",
+    "crop": "Banana",
+    "symptoms": "Yellowing leaves, rot spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Banana or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 184,
+    "name": "Banana Rust",
+    "crop": "Banana",
+    "symptoms": "Yellowing leaves, rust spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Banana or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 185,
+    "name": "Banana Spot",
+    "crop": "Banana",
+    "symptoms": "Yellowing leaves, spot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Banana or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 186,
+    "name": "Banana Mildew",
+    "crop": "Banana",
+    "symptoms": "Yellowing leaves, mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Banana or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 187,
+    "name": "Banana Mosaic",
+    "crop": "Banana",
+    "symptoms": "Yellowing leaves, mosaic spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Banana or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 188,
+    "name": "Banana Streak",
+    "crop": "Banana",
+    "symptoms": "Yellowing leaves, streak spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Banana or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 189,
+    "name": "Banana Smut",
+    "crop": "Banana",
+    "symptoms": "Yellowing leaves, smut spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Banana or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 190,
+    "name": "Banana Canker",
+    "crop": "Banana",
+    "symptoms": "Yellowing leaves, canker spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Banana or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 191,
+    "name": "Banana Scab",
+    "crop": "Banana",
+    "symptoms": "Yellowing leaves, scab spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Banana or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 192,
+    "name": "Banana Curl",
+    "crop": "Banana",
+    "symptoms": "Yellowing leaves, curl spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Banana or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 193,
+    "name": "Banana Anthracnose",
+    "crop": "Banana",
+    "symptoms": "Yellowing leaves, anthracnose spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Banana or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 194,
+    "name": "Banana Dieback",
+    "crop": "Banana",
+    "symptoms": "Yellowing leaves, dieback spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Banana or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 195,
+    "name": "Banana Leaf Spot",
+    "crop": "Banana",
+    "symptoms": "Yellowing leaves, leaf spot spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Banana or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 196,
+    "name": "Banana Root Rot",
+    "crop": "Banana",
+    "symptoms": "Yellowing leaves, root rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Banana or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 197,
+    "name": "Banana Stem Rot",
+    "crop": "Banana",
+    "symptoms": "Yellowing leaves, stem rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Banana or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 198,
+    "name": "Banana Fruit Rot",
+    "crop": "Banana",
+    "symptoms": "Yellowing leaves, fruit rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Banana or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 199,
+    "name": "Banana Downy Mildew",
+    "crop": "Banana",
+    "symptoms": "Yellowing leaves, downy mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Banana or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 200,
+    "name": "Banana Powdery Mildew",
+    "crop": "Banana",
+    "symptoms": "Yellowing leaves, powdery mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Banana or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 201,
+    "name": "Cassava Blight",
+    "crop": "Cassava",
+    "symptoms": "Yellowing leaves, blight spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Cassava or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 202,
+    "name": "Cassava Wilt",
+    "crop": "Cassava",
+    "symptoms": "Yellowing leaves, wilt spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Cassava or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 203,
+    "name": "Cassava Rot",
+    "crop": "Cassava",
+    "symptoms": "Yellowing leaves, rot spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Cassava or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 204,
+    "name": "Cassava Rust",
+    "crop": "Cassava",
+    "symptoms": "Yellowing leaves, rust spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Cassava or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 205,
+    "name": "Cassava Spot",
+    "crop": "Cassava",
+    "symptoms": "Yellowing leaves, spot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Cassava or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 206,
+    "name": "Cassava Mildew",
+    "crop": "Cassava",
+    "symptoms": "Yellowing leaves, mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Cassava or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 207,
+    "name": "Cassava Mosaic",
+    "crop": "Cassava",
+    "symptoms": "Yellowing leaves, mosaic spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Cassava or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 208,
+    "name": "Cassava Streak",
+    "crop": "Cassava",
+    "symptoms": "Yellowing leaves, streak spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Cassava or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 209,
+    "name": "Cassava Smut",
+    "crop": "Cassava",
+    "symptoms": "Yellowing leaves, smut spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Cassava or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 210,
+    "name": "Cassava Canker",
+    "crop": "Cassava",
+    "symptoms": "Yellowing leaves, canker spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Cassava or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 211,
+    "name": "Cassava Scab",
+    "crop": "Cassava",
+    "symptoms": "Yellowing leaves, scab spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Cassava or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 212,
+    "name": "Cassava Curl",
+    "crop": "Cassava",
+    "symptoms": "Yellowing leaves, curl spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Cassava or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 213,
+    "name": "Cassava Anthracnose",
+    "crop": "Cassava",
+    "symptoms": "Yellowing leaves, anthracnose spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Cassava or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 214,
+    "name": "Cassava Dieback",
+    "crop": "Cassava",
+    "symptoms": "Yellowing leaves, dieback spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Cassava or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 215,
+    "name": "Cassava Leaf Spot",
+    "crop": "Cassava",
+    "symptoms": "Yellowing leaves, leaf spot spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Cassava or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 216,
+    "name": "Cassava Root Rot",
+    "crop": "Cassava",
+    "symptoms": "Yellowing leaves, root rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Cassava or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 217,
+    "name": "Cassava Stem Rot",
+    "crop": "Cassava",
+    "symptoms": "Yellowing leaves, stem rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Cassava or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 218,
+    "name": "Cassava Fruit Rot",
+    "crop": "Cassava",
+    "symptoms": "Yellowing leaves, fruit rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Cassava or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 219,
+    "name": "Cassava Downy Mildew",
+    "crop": "Cassava",
+    "symptoms": "Yellowing leaves, downy mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Cassava or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 220,
+    "name": "Cassava Powdery Mildew",
+    "crop": "Cassava",
+    "symptoms": "Yellowing leaves, powdery mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Cassava or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 221,
+    "name": "Beans Blight",
+    "crop": "Beans",
+    "symptoms": "Yellowing leaves, blight spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Beans or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 222,
+    "name": "Beans Wilt",
+    "crop": "Beans",
+    "symptoms": "Yellowing leaves, wilt spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Beans or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 223,
+    "name": "Beans Rot",
+    "crop": "Beans",
+    "symptoms": "Yellowing leaves, rot spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Beans or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 224,
+    "name": "Beans Rust",
+    "crop": "Beans",
+    "symptoms": "Yellowing leaves, rust spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Beans or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 225,
+    "name": "Beans Spot",
+    "crop": "Beans",
+    "symptoms": "Yellowing leaves, spot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Beans or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 226,
+    "name": "Beans Mildew",
+    "crop": "Beans",
+    "symptoms": "Yellowing leaves, mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Beans or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 227,
+    "name": "Beans Mosaic",
+    "crop": "Beans",
+    "symptoms": "Yellowing leaves, mosaic spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Beans or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 228,
+    "name": "Beans Streak",
+    "crop": "Beans",
+    "symptoms": "Yellowing leaves, streak spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Beans or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 229,
+    "name": "Beans Smut",
+    "crop": "Beans",
+    "symptoms": "Yellowing leaves, smut spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Beans or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 230,
+    "name": "Beans Canker",
+    "crop": "Beans",
+    "symptoms": "Yellowing leaves, canker spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Beans or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 231,
+    "name": "Beans Scab",
+    "crop": "Beans",
+    "symptoms": "Yellowing leaves, scab spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Beans or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 232,
+    "name": "Beans Curl",
+    "crop": "Beans",
+    "symptoms": "Yellowing leaves, curl spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Beans or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 233,
+    "name": "Beans Anthracnose",
+    "crop": "Beans",
+    "symptoms": "Yellowing leaves, anthracnose spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Beans or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 234,
+    "name": "Beans Dieback",
+    "crop": "Beans",
+    "symptoms": "Yellowing leaves, dieback spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Beans or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 235,
+    "name": "Beans Leaf Spot",
+    "crop": "Beans",
+    "symptoms": "Yellowing leaves, leaf spot spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Beans or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 236,
+    "name": "Beans Root Rot",
+    "crop": "Beans",
+    "symptoms": "Yellowing leaves, root rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Beans or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 237,
+    "name": "Beans Stem Rot",
+    "crop": "Beans",
+    "symptoms": "Yellowing leaves, stem rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Beans or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 238,
+    "name": "Beans Fruit Rot",
+    "crop": "Beans",
+    "symptoms": "Yellowing leaves, fruit rot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Beans or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 239,
+    "name": "Beans Downy Mildew",
+    "crop": "Beans",
+    "symptoms": "Yellowing leaves, downy mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Beans or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 240,
+    "name": "Beans Powdery Mildew",
+    "crop": "Beans",
+    "symptoms": "Yellowing leaves, powdery mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Beans or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 241,
+    "name": "Sorghum Blight",
+    "crop": "Sorghum",
+    "symptoms": "Yellowing leaves, blight spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Sorghum or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 242,
+    "name": "Sorghum Wilt",
+    "crop": "Sorghum",
+    "symptoms": "Yellowing leaves, wilt spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Sorghum or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 243,
+    "name": "Sorghum Rot",
+    "crop": "Sorghum",
+    "symptoms": "Yellowing leaves, rot spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Sorghum or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 244,
+    "name": "Sorghum Rust",
+    "crop": "Sorghum",
+    "symptoms": "Yellowing leaves, rust spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Sorghum or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 245,
+    "name": "Sorghum Spot",
+    "crop": "Sorghum",
+    "symptoms": "Yellowing leaves, spot spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Sorghum or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 246,
+    "name": "Sorghum Mildew",
+    "crop": "Sorghum",
+    "symptoms": "Yellowing leaves, mildew spots, reduced yield.",
+    "cause": "Fungal",
+    "treatment": "Apply appropriate fungicide for Sorghum or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 247,
+    "name": "Sorghum Mosaic",
+    "crop": "Sorghum",
+    "symptoms": "Yellowing leaves, mosaic spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Sorghum or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 248,
+    "name": "Sorghum Streak",
+    "crop": "Sorghum",
+    "symptoms": "Yellowing leaves, streak spots, reduced yield.",
+    "cause": "Viral",
+    "treatment": "Apply appropriate fungicide for Sorghum or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 249,
+    "name": "Sorghum Smut",
+    "crop": "Sorghum",
+    "symptoms": "Yellowing leaves, smut spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Sorghum or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  },
+  {
+    "id": 250,
+    "name": "Sorghum Canker",
+    "crop": "Sorghum",
+    "symptoms": "Yellowing leaves, canker spots, reduced yield.",
+    "cause": "Bacterial",
+    "treatment": "Apply appropriate fungicide for Sorghum or remove infected plants.",
+    "prevention": "Crop rotation, use resistant varieties, ensure good drainage."
+  }
+]

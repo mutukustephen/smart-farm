@@ -1,0 +1,2502 @@
+[
+  {
+    "id": 1,
+    "name": "Early Maturing Maize",
+    "type": "Cereal",
+    "variety": "Early Maturing",
+    "days_to_maturity": 155,
+    "optimal_temp": "21-29\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.4-7.3"
+  },
+  {
+    "id": 2,
+    "name": "Late Maturing Maize",
+    "type": "Cereal",
+    "variety": "Late Maturing",
+    "days_to_maturity": 91,
+    "optimal_temp": "16-29\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.9-6.7"
+  },
+  {
+    "id": 3,
+    "name": "Drought Resistant Maize",
+    "type": "Cereal",
+    "variety": "Drought Resistant",
+    "days_to_maturity": 122,
+    "optimal_temp": "19-28\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.6-7.4"
+  },
+  {
+    "id": 4,
+    "name": "Disease Resistant Maize",
+    "type": "Cereal",
+    "variety": "Disease Resistant",
+    "days_to_maturity": 81,
+    "optimal_temp": "22-31\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.9-6.8"
+  },
+  {
+    "id": 5,
+    "name": "High Yield Maize",
+    "type": "Cereal",
+    "variety": "High Yield",
+    "days_to_maturity": 106,
+    "optimal_temp": "15-33\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.4-7.0"
+  },
+  {
+    "id": 6,
+    "name": "Hybrid Maize",
+    "type": "Cereal",
+    "variety": "Hybrid",
+    "days_to_maturity": 69,
+    "optimal_temp": "19-30\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.6-7.3"
+  },
+  {
+    "id": 7,
+    "name": "Heirloom Maize",
+    "type": "Cereal",
+    "variety": "Heirloom",
+    "days_to_maturity": 61,
+    "optimal_temp": "15-30\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.5-6.9"
+  },
+  {
+    "id": 8,
+    "name": "GMO Maize",
+    "type": "Cereal",
+    "variety": "GMO",
+    "days_to_maturity": 72,
+    "optimal_temp": "20-32\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.9-7.2"
+  },
+  {
+    "id": 9,
+    "name": "Organic Maize",
+    "type": "Cereal",
+    "variety": "Organic",
+    "days_to_maturity": 119,
+    "optimal_temp": "21-26\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.5-6.8"
+  },
+  {
+    "id": 10,
+    "name": "Dwarf Maize",
+    "type": "Cereal",
+    "variety": "Dwarf",
+    "days_to_maturity": 151,
+    "optimal_temp": "23-34\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.1-7.0"
+  },
+  {
+    "id": 11,
+    "name": "Giant Maize",
+    "type": "Cereal",
+    "variety": "Giant",
+    "days_to_maturity": 115,
+    "optimal_temp": "17-32\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.6-7.2"
+  },
+  {
+    "id": 12,
+    "name": "Climbing Maize",
+    "type": "Cereal",
+    "variety": "Climbing",
+    "days_to_maturity": 144,
+    "optimal_temp": "22-34\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.3-6.7"
+  },
+  {
+    "id": 13,
+    "name": "Bush Maize",
+    "type": "Cereal",
+    "variety": "Bush",
+    "days_to_maturity": 158,
+    "optimal_temp": "20-28\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.2-6.6"
+  },
+  {
+    "id": 14,
+    "name": "Red Maize",
+    "type": "Cereal",
+    "variety": "Red",
+    "days_to_maturity": 158,
+    "optimal_temp": "21-32\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.8-6.7"
+  },
+  {
+    "id": 15,
+    "name": "Green Maize",
+    "type": "Cereal",
+    "variety": "Green",
+    "days_to_maturity": 146,
+    "optimal_temp": "19-34\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.5-7.3"
+  },
+  {
+    "id": 16,
+    "name": "Yellow Maize",
+    "type": "Cereal",
+    "variety": "Yellow",
+    "days_to_maturity": 61,
+    "optimal_temp": "24-32\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.9-7.3"
+  },
+  {
+    "id": 17,
+    "name": "Purple Maize",
+    "type": "Cereal",
+    "variety": "Purple",
+    "days_to_maturity": 128,
+    "optimal_temp": "15-26\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.8-7.5"
+  },
+  {
+    "id": 18,
+    "name": "White Maize",
+    "type": "Cereal",
+    "variety": "White",
+    "days_to_maturity": 116,
+    "optimal_temp": "19-27\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.3-7.2"
+  },
+  {
+    "id": 19,
+    "name": "Black Maize",
+    "type": "Cereal",
+    "variety": "Black",
+    "days_to_maturity": 129,
+    "optimal_temp": "25-29\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.0-7.1"
+  },
+  {
+    "id": 20,
+    "name": "Sweet Maize",
+    "type": "Cereal",
+    "variety": "Sweet",
+    "days_to_maturity": 80,
+    "optimal_temp": "19-27\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.8-7.4"
+  },
+  {
+    "id": 21,
+    "name": "Bitter Maize",
+    "type": "Cereal",
+    "variety": "Bitter",
+    "days_to_maturity": 157,
+    "optimal_temp": "20-28\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.5-6.6"
+  },
+  {
+    "id": 22,
+    "name": "Spicy Maize",
+    "type": "Cereal",
+    "variety": "Spicy",
+    "days_to_maturity": 79,
+    "optimal_temp": "20-27\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.3-7.3"
+  },
+  {
+    "id": 23,
+    "name": "Aromatic Maize",
+    "type": "Cereal",
+    "variety": "Aromatic",
+    "days_to_maturity": 111,
+    "optimal_temp": "19-35\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.6-7.0"
+  },
+  {
+    "id": 24,
+    "name": "Medicinal Maize",
+    "type": "Cereal",
+    "variety": "Medicinal",
+    "days_to_maturity": 119,
+    "optimal_temp": "24-32\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.9-7.5"
+  },
+  {
+    "id": 25,
+    "name": "Ornamental Maize",
+    "type": "Cereal",
+    "variety": "Ornamental",
+    "days_to_maturity": 65,
+    "optimal_temp": "15-27\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.4-7.2"
+  },
+  {
+    "id": 26,
+    "name": "Fodder Maize",
+    "type": "Cereal",
+    "variety": "Fodder",
+    "days_to_maturity": 100,
+    "optimal_temp": "18-33\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.2-6.9"
+  },
+  {
+    "id": 27,
+    "name": "Industrial Maize",
+    "type": "Cereal",
+    "variety": "Industrial",
+    "days_to_maturity": 83,
+    "optimal_temp": "17-33\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.2-6.9"
+  },
+  {
+    "id": 28,
+    "name": "Wild Maize",
+    "type": "Cereal",
+    "variety": "Wild",
+    "days_to_maturity": 89,
+    "optimal_temp": "24-30\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.0-6.8"
+  },
+  {
+    "id": 29,
+    "name": "Improved Maize",
+    "type": "Cereal",
+    "variety": "Improved",
+    "days_to_maturity": 180,
+    "optimal_temp": "23-31\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.0-6.6"
+  },
+  {
+    "id": 30,
+    "name": "Local Maize",
+    "type": "Cereal",
+    "variety": "Local",
+    "days_to_maturity": 63,
+    "optimal_temp": "19-29\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.8-6.7"
+  },
+  {
+    "id": 31,
+    "name": "Early Maturing Tomato",
+    "type": "Vegetable",
+    "variety": "Early Maturing",
+    "days_to_maturity": 67,
+    "optimal_temp": "22-33\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.3-6.6"
+  },
+  {
+    "id": 32,
+    "name": "Late Maturing Tomato",
+    "type": "Vegetable",
+    "variety": "Late Maturing",
+    "days_to_maturity": 65,
+    "optimal_temp": "22-26\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.3-7.2"
+  },
+  {
+    "id": 33,
+    "name": "Drought Resistant Tomato",
+    "type": "Vegetable",
+    "variety": "Drought Resistant",
+    "days_to_maturity": 87,
+    "optimal_temp": "20-31\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.7-6.7"
+  },
+  {
+    "id": 34,
+    "name": "Disease Resistant Tomato",
+    "type": "Vegetable",
+    "variety": "Disease Resistant",
+    "days_to_maturity": 156,
+    "optimal_temp": "17-30\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.3-6.7"
+  },
+  {
+    "id": 35,
+    "name": "High Yield Tomato",
+    "type": "Vegetable",
+    "variety": "High Yield",
+    "days_to_maturity": 79,
+    "optimal_temp": "15-30\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.4-6.8"
+  },
+  {
+    "id": 36,
+    "name": "Hybrid Tomato",
+    "type": "Vegetable",
+    "variety": "Hybrid",
+    "days_to_maturity": 94,
+    "optimal_temp": "20-34\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.2-7.1"
+  },
+  {
+    "id": 37,
+    "name": "Heirloom Tomato",
+    "type": "Vegetable",
+    "variety": "Heirloom",
+    "days_to_maturity": 70,
+    "optimal_temp": "21-26\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.0-7.0"
+  },
+  {
+    "id": 38,
+    "name": "GMO Tomato",
+    "type": "Vegetable",
+    "variety": "GMO",
+    "days_to_maturity": 68,
+    "optimal_temp": "25-35\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.0-7.5"
+  },
+  {
+    "id": 39,
+    "name": "Organic Tomato",
+    "type": "Vegetable",
+    "variety": "Organic",
+    "days_to_maturity": 120,
+    "optimal_temp": "25-31\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.7-6.8"
+  },
+  {
+    "id": 40,
+    "name": "Dwarf Tomato",
+    "type": "Vegetable",
+    "variety": "Dwarf",
+    "days_to_maturity": 98,
+    "optimal_temp": "19-26\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.0-6.6"
+  },
+  {
+    "id": 41,
+    "name": "Giant Tomato",
+    "type": "Vegetable",
+    "variety": "Giant",
+    "days_to_maturity": 126,
+    "optimal_temp": "20-31\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.2-7.0"
+  },
+  {
+    "id": 42,
+    "name": "Climbing Tomato",
+    "type": "Vegetable",
+    "variety": "Climbing",
+    "days_to_maturity": 102,
+    "optimal_temp": "18-30\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.4-7.2"
+  },
+  {
+    "id": 43,
+    "name": "Bush Tomato",
+    "type": "Vegetable",
+    "variety": "Bush",
+    "days_to_maturity": 160,
+    "optimal_temp": "18-26\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.3-6.9"
+  },
+  {
+    "id": 44,
+    "name": "Red Tomato",
+    "type": "Vegetable",
+    "variety": "Red",
+    "days_to_maturity": 143,
+    "optimal_temp": "25-29\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.8-6.9"
+  },
+  {
+    "id": 45,
+    "name": "Green Tomato",
+    "type": "Vegetable",
+    "variety": "Green",
+    "days_to_maturity": 169,
+    "optimal_temp": "20-27\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.5-7.3"
+  },
+  {
+    "id": 46,
+    "name": "Yellow Tomato",
+    "type": "Vegetable",
+    "variety": "Yellow",
+    "days_to_maturity": 142,
+    "optimal_temp": "21-28\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.5-7.2"
+  },
+  {
+    "id": 47,
+    "name": "Purple Tomato",
+    "type": "Vegetable",
+    "variety": "Purple",
+    "days_to_maturity": 73,
+    "optimal_temp": "17-28\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.2-6.9"
+  },
+  {
+    "id": 48,
+    "name": "White Tomato",
+    "type": "Vegetable",
+    "variety": "White",
+    "days_to_maturity": 144,
+    "optimal_temp": "15-27\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.2-7.3"
+  },
+  {
+    "id": 49,
+    "name": "Black Tomato",
+    "type": "Vegetable",
+    "variety": "Black",
+    "days_to_maturity": 113,
+    "optimal_temp": "21-28\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.4-7.3"
+  },
+  {
+    "id": 50,
+    "name": "Sweet Tomato",
+    "type": "Vegetable",
+    "variety": "Sweet",
+    "days_to_maturity": 89,
+    "optimal_temp": "25-29\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.9-7.5"
+  },
+  {
+    "id": 51,
+    "name": "Bitter Tomato",
+    "type": "Vegetable",
+    "variety": "Bitter",
+    "days_to_maturity": 92,
+    "optimal_temp": "25-31\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.0-6.9"
+  },
+  {
+    "id": 52,
+    "name": "Spicy Tomato",
+    "type": "Vegetable",
+    "variety": "Spicy",
+    "days_to_maturity": 98,
+    "optimal_temp": "20-28\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.9-7.2"
+  },
+  {
+    "id": 53,
+    "name": "Aromatic Tomato",
+    "type": "Vegetable",
+    "variety": "Aromatic",
+    "days_to_maturity": 88,
+    "optimal_temp": "16-27\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.8-7.0"
+  },
+  {
+    "id": 54,
+    "name": "Medicinal Tomato",
+    "type": "Vegetable",
+    "variety": "Medicinal",
+    "days_to_maturity": 61,
+    "optimal_temp": "20-32\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.2-7.0"
+  },
+  {
+    "id": 55,
+    "name": "Ornamental Tomato",
+    "type": "Vegetable",
+    "variety": "Ornamental",
+    "days_to_maturity": 99,
+    "optimal_temp": "21-34\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.5-6.9"
+  },
+  {
+    "id": 56,
+    "name": "Fodder Tomato",
+    "type": "Vegetable",
+    "variety": "Fodder",
+    "days_to_maturity": 92,
+    "optimal_temp": "19-32\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.0-6.9"
+  },
+  {
+    "id": 57,
+    "name": "Industrial Tomato",
+    "type": "Vegetable",
+    "variety": "Industrial",
+    "days_to_maturity": 178,
+    "optimal_temp": "15-32\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.4-7.1"
+  },
+  {
+    "id": 58,
+    "name": "Wild Tomato",
+    "type": "Vegetable",
+    "variety": "Wild",
+    "days_to_maturity": 77,
+    "optimal_temp": "17-27\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.4-6.9"
+  },
+  {
+    "id": 59,
+    "name": "Improved Tomato",
+    "type": "Vegetable",
+    "variety": "Improved",
+    "days_to_maturity": 156,
+    "optimal_temp": "19-35\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.7-6.9"
+  },
+  {
+    "id": 60,
+    "name": "Local Tomato",
+    "type": "Vegetable",
+    "variety": "Local",
+    "days_to_maturity": 95,
+    "optimal_temp": "23-30\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.2-6.8"
+  },
+  {
+    "id": 61,
+    "name": "Early Maturing Potato",
+    "type": "Tuber",
+    "variety": "Early Maturing",
+    "days_to_maturity": 136,
+    "optimal_temp": "25-31\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.9-7.1"
+  },
+  {
+    "id": 62,
+    "name": "Late Maturing Potato",
+    "type": "Tuber",
+    "variety": "Late Maturing",
+    "days_to_maturity": 168,
+    "optimal_temp": "16-34\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.1-7.1"
+  },
+  {
+    "id": 63,
+    "name": "Drought Resistant Potato",
+    "type": "Tuber",
+    "variety": "Drought Resistant",
+    "days_to_maturity": 173,
+    "optimal_temp": "16-34\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.8-7.4"
+  },
+  {
+    "id": 64,
+    "name": "Disease Resistant Potato",
+    "type": "Tuber",
+    "variety": "Disease Resistant",
+    "days_to_maturity": 87,
+    "optimal_temp": "18-28\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.4-6.8"
+  },
+  {
+    "id": 65,
+    "name": "High Yield Potato",
+    "type": "Tuber",
+    "variety": "High Yield",
+    "days_to_maturity": 108,
+    "optimal_temp": "22-26\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.1-7.3"
+  },
+  {
+    "id": 66,
+    "name": "Hybrid Potato",
+    "type": "Tuber",
+    "variety": "Hybrid",
+    "days_to_maturity": 86,
+    "optimal_temp": "17-28\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.9-7.3"
+  },
+  {
+    "id": 67,
+    "name": "Heirloom Potato",
+    "type": "Tuber",
+    "variety": "Heirloom",
+    "days_to_maturity": 65,
+    "optimal_temp": "16-31\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.9-7.0"
+  },
+  {
+    "id": 68,
+    "name": "GMO Potato",
+    "type": "Tuber",
+    "variety": "GMO",
+    "days_to_maturity": 123,
+    "optimal_temp": "16-33\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.1-7.0"
+  },
+  {
+    "id": 69,
+    "name": "Organic Potato",
+    "type": "Tuber",
+    "variety": "Organic",
+    "days_to_maturity": 81,
+    "optimal_temp": "17-26\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.4-6.9"
+  },
+  {
+    "id": 70,
+    "name": "Dwarf Potato",
+    "type": "Tuber",
+    "variety": "Dwarf",
+    "days_to_maturity": 75,
+    "optimal_temp": "23-32\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.2-6.7"
+  },
+  {
+    "id": 71,
+    "name": "Giant Potato",
+    "type": "Tuber",
+    "variety": "Giant",
+    "days_to_maturity": 151,
+    "optimal_temp": "21-27\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.2-6.7"
+  },
+  {
+    "id": 72,
+    "name": "Climbing Potato",
+    "type": "Tuber",
+    "variety": "Climbing",
+    "days_to_maturity": 68,
+    "optimal_temp": "17-35\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.4-6.9"
+  },
+  {
+    "id": 73,
+    "name": "Bush Potato",
+    "type": "Tuber",
+    "variety": "Bush",
+    "days_to_maturity": 66,
+    "optimal_temp": "17-31\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.4-7.1"
+  },
+  {
+    "id": 74,
+    "name": "Red Potato",
+    "type": "Tuber",
+    "variety": "Red",
+    "days_to_maturity": 94,
+    "optimal_temp": "15-26\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.4-6.6"
+  },
+  {
+    "id": 75,
+    "name": "Green Potato",
+    "type": "Tuber",
+    "variety": "Green",
+    "days_to_maturity": 106,
+    "optimal_temp": "24-26\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.2-7.2"
+  },
+  {
+    "id": 76,
+    "name": "Yellow Potato",
+    "type": "Tuber",
+    "variety": "Yellow",
+    "days_to_maturity": 91,
+    "optimal_temp": "18-33\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.8-7.5"
+  },
+  {
+    "id": 77,
+    "name": "Purple Potato",
+    "type": "Tuber",
+    "variety": "Purple",
+    "days_to_maturity": 99,
+    "optimal_temp": "18-34\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.3-6.8"
+  },
+  {
+    "id": 78,
+    "name": "White Potato",
+    "type": "Tuber",
+    "variety": "White",
+    "days_to_maturity": 154,
+    "optimal_temp": "15-26\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.2-7.5"
+  },
+  {
+    "id": 79,
+    "name": "Black Potato",
+    "type": "Tuber",
+    "variety": "Black",
+    "days_to_maturity": 152,
+    "optimal_temp": "25-28\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.7-7.2"
+  },
+  {
+    "id": 80,
+    "name": "Sweet Potato",
+    "type": "Tuber",
+    "variety": "Sweet",
+    "days_to_maturity": 161,
+    "optimal_temp": "25-32\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.1-7.5"
+  },
+  {
+    "id": 81,
+    "name": "Bitter Potato",
+    "type": "Tuber",
+    "variety": "Bitter",
+    "days_to_maturity": 75,
+    "optimal_temp": "17-28\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.0-7.2"
+  },
+  {
+    "id": 82,
+    "name": "Spicy Potato",
+    "type": "Tuber",
+    "variety": "Spicy",
+    "days_to_maturity": 67,
+    "optimal_temp": "20-26\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.1-7.5"
+  },
+  {
+    "id": 83,
+    "name": "Aromatic Potato",
+    "type": "Tuber",
+    "variety": "Aromatic",
+    "days_to_maturity": 120,
+    "optimal_temp": "22-27\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.5-6.9"
+  },
+  {
+    "id": 84,
+    "name": "Medicinal Potato",
+    "type": "Tuber",
+    "variety": "Medicinal",
+    "days_to_maturity": 112,
+    "optimal_temp": "17-28\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.9-6.9"
+  },
+  {
+    "id": 85,
+    "name": "Ornamental Potato",
+    "type": "Tuber",
+    "variety": "Ornamental",
+    "days_to_maturity": 164,
+    "optimal_temp": "17-31\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.8-7.5"
+  },
+  {
+    "id": 86,
+    "name": "Fodder Potato",
+    "type": "Tuber",
+    "variety": "Fodder",
+    "days_to_maturity": 84,
+    "optimal_temp": "25-34\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.0-7.4"
+  },
+  {
+    "id": 87,
+    "name": "Industrial Potato",
+    "type": "Tuber",
+    "variety": "Industrial",
+    "days_to_maturity": 145,
+    "optimal_temp": "21-32\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.6-7.3"
+  },
+  {
+    "id": 88,
+    "name": "Wild Potato",
+    "type": "Tuber",
+    "variety": "Wild",
+    "days_to_maturity": 142,
+    "optimal_temp": "16-27\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.8-6.6"
+  },
+  {
+    "id": 89,
+    "name": "Improved Potato",
+    "type": "Tuber",
+    "variety": "Improved",
+    "days_to_maturity": 131,
+    "optimal_temp": "25-34\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.9-6.7"
+  },
+  {
+    "id": 90,
+    "name": "Local Potato",
+    "type": "Tuber",
+    "variety": "Local",
+    "days_to_maturity": 132,
+    "optimal_temp": "22-26\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.1-7.0"
+  },
+  {
+    "id": 91,
+    "name": "Early Maturing Wheat",
+    "type": "Cereal",
+    "variety": "Early Maturing",
+    "days_to_maturity": 96,
+    "optimal_temp": "25-32\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.6-6.7"
+  },
+  {
+    "id": 92,
+    "name": "Late Maturing Wheat",
+    "type": "Cereal",
+    "variety": "Late Maturing",
+    "days_to_maturity": 103,
+    "optimal_temp": "17-29\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.5-6.8"
+  },
+  {
+    "id": 93,
+    "name": "Drought Resistant Wheat",
+    "type": "Cereal",
+    "variety": "Drought Resistant",
+    "days_to_maturity": 121,
+    "optimal_temp": "23-29\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.9-7.1"
+  },
+  {
+    "id": 94,
+    "name": "Disease Resistant Wheat",
+    "type": "Cereal",
+    "variety": "Disease Resistant",
+    "days_to_maturity": 67,
+    "optimal_temp": "17-32\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.3-7.0"
+  },
+  {
+    "id": 95,
+    "name": "High Yield Wheat",
+    "type": "Cereal",
+    "variety": "High Yield",
+    "days_to_maturity": 80,
+    "optimal_temp": "20-26\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.1-6.9"
+  },
+  {
+    "id": 96,
+    "name": "Hybrid Wheat",
+    "type": "Cereal",
+    "variety": "Hybrid",
+    "days_to_maturity": 94,
+    "optimal_temp": "15-35\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.3-7.2"
+  },
+  {
+    "id": 97,
+    "name": "Heirloom Wheat",
+    "type": "Cereal",
+    "variety": "Heirloom",
+    "days_to_maturity": 179,
+    "optimal_temp": "25-27\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.9-7.0"
+  },
+  {
+    "id": 98,
+    "name": "GMO Wheat",
+    "type": "Cereal",
+    "variety": "GMO",
+    "days_to_maturity": 65,
+    "optimal_temp": "24-28\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.6-6.7"
+  },
+  {
+    "id": 99,
+    "name": "Organic Wheat",
+    "type": "Cereal",
+    "variety": "Organic",
+    "days_to_maturity": 179,
+    "optimal_temp": "23-31\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.4-7.5"
+  },
+  {
+    "id": 100,
+    "name": "Dwarf Wheat",
+    "type": "Cereal",
+    "variety": "Dwarf",
+    "days_to_maturity": 103,
+    "optimal_temp": "15-35\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.5-6.6"
+  },
+  {
+    "id": 101,
+    "name": "Giant Wheat",
+    "type": "Cereal",
+    "variety": "Giant",
+    "days_to_maturity": 83,
+    "optimal_temp": "20-28\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.4-6.7"
+  },
+  {
+    "id": 102,
+    "name": "Climbing Wheat",
+    "type": "Cereal",
+    "variety": "Climbing",
+    "days_to_maturity": 167,
+    "optimal_temp": "24-34\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.5-6.9"
+  },
+  {
+    "id": 103,
+    "name": "Bush Wheat",
+    "type": "Cereal",
+    "variety": "Bush",
+    "days_to_maturity": 104,
+    "optimal_temp": "16-35\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.7-7.4"
+  },
+  {
+    "id": 104,
+    "name": "Red Wheat",
+    "type": "Cereal",
+    "variety": "Red",
+    "days_to_maturity": 72,
+    "optimal_temp": "23-27\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.0-7.0"
+  },
+  {
+    "id": 105,
+    "name": "Green Wheat",
+    "type": "Cereal",
+    "variety": "Green",
+    "days_to_maturity": 64,
+    "optimal_temp": "25-33\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.6-7.4"
+  },
+  {
+    "id": 106,
+    "name": "Yellow Wheat",
+    "type": "Cereal",
+    "variety": "Yellow",
+    "days_to_maturity": 87,
+    "optimal_temp": "15-33\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.2-6.9"
+  },
+  {
+    "id": 107,
+    "name": "Purple Wheat",
+    "type": "Cereal",
+    "variety": "Purple",
+    "days_to_maturity": 106,
+    "optimal_temp": "20-26\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.7-6.9"
+  },
+  {
+    "id": 108,
+    "name": "White Wheat",
+    "type": "Cereal",
+    "variety": "White",
+    "days_to_maturity": 136,
+    "optimal_temp": "15-30\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.3-7.0"
+  },
+  {
+    "id": 109,
+    "name": "Black Wheat",
+    "type": "Cereal",
+    "variety": "Black",
+    "days_to_maturity": 87,
+    "optimal_temp": "24-27\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.8-6.6"
+  },
+  {
+    "id": 110,
+    "name": "Sweet Wheat",
+    "type": "Cereal",
+    "variety": "Sweet",
+    "days_to_maturity": 159,
+    "optimal_temp": "16-26\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.5-7.5"
+  },
+  {
+    "id": 111,
+    "name": "Bitter Wheat",
+    "type": "Cereal",
+    "variety": "Bitter",
+    "days_to_maturity": 79,
+    "optimal_temp": "17-33\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.2-6.6"
+  },
+  {
+    "id": 112,
+    "name": "Spicy Wheat",
+    "type": "Cereal",
+    "variety": "Spicy",
+    "days_to_maturity": 77,
+    "optimal_temp": "24-32\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.0-7.1"
+  },
+  {
+    "id": 113,
+    "name": "Aromatic Wheat",
+    "type": "Cereal",
+    "variety": "Aromatic",
+    "days_to_maturity": 98,
+    "optimal_temp": "22-29\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.6-6.9"
+  },
+  {
+    "id": 114,
+    "name": "Medicinal Wheat",
+    "type": "Cereal",
+    "variety": "Medicinal",
+    "days_to_maturity": 77,
+    "optimal_temp": "19-30\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.7-6.9"
+  },
+  {
+    "id": 115,
+    "name": "Ornamental Wheat",
+    "type": "Cereal",
+    "variety": "Ornamental",
+    "days_to_maturity": 150,
+    "optimal_temp": "17-27\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.3-7.0"
+  },
+  {
+    "id": 116,
+    "name": "Fodder Wheat",
+    "type": "Cereal",
+    "variety": "Fodder",
+    "days_to_maturity": 119,
+    "optimal_temp": "22-32\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.3-7.1"
+  },
+  {
+    "id": 117,
+    "name": "Industrial Wheat",
+    "type": "Cereal",
+    "variety": "Industrial",
+    "days_to_maturity": 72,
+    "optimal_temp": "19-33\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.0-7.4"
+  },
+  {
+    "id": 118,
+    "name": "Wild Wheat",
+    "type": "Cereal",
+    "variety": "Wild",
+    "days_to_maturity": 146,
+    "optimal_temp": "23-35\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.0-6.9"
+  },
+  {
+    "id": 119,
+    "name": "Improved Wheat",
+    "type": "Cereal",
+    "variety": "Improved",
+    "days_to_maturity": 73,
+    "optimal_temp": "24-32\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.0-6.6"
+  },
+  {
+    "id": 120,
+    "name": "Local Wheat",
+    "type": "Cereal",
+    "variety": "Local",
+    "days_to_maturity": 78,
+    "optimal_temp": "21-30\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.3-7.0"
+  },
+  {
+    "id": 121,
+    "name": "Early Maturing Rice",
+    "type": "Cereal",
+    "variety": "Early Maturing",
+    "days_to_maturity": 106,
+    "optimal_temp": "22-32\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.5-6.9"
+  },
+  {
+    "id": 122,
+    "name": "Late Maturing Rice",
+    "type": "Cereal",
+    "variety": "Late Maturing",
+    "days_to_maturity": 169,
+    "optimal_temp": "22-31\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.6-6.7"
+  },
+  {
+    "id": 123,
+    "name": "Drought Resistant Rice",
+    "type": "Cereal",
+    "variety": "Drought Resistant",
+    "days_to_maturity": 90,
+    "optimal_temp": "22-35\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.3-6.7"
+  },
+  {
+    "id": 124,
+    "name": "Disease Resistant Rice",
+    "type": "Cereal",
+    "variety": "Disease Resistant",
+    "days_to_maturity": 173,
+    "optimal_temp": "24-26\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.4-6.6"
+  },
+  {
+    "id": 125,
+    "name": "High Yield Rice",
+    "type": "Cereal",
+    "variety": "High Yield",
+    "days_to_maturity": 167,
+    "optimal_temp": "21-30\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.3-6.9"
+  },
+  {
+    "id": 126,
+    "name": "Hybrid Rice",
+    "type": "Cereal",
+    "variety": "Hybrid",
+    "days_to_maturity": 114,
+    "optimal_temp": "22-33\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.4-7.4"
+  },
+  {
+    "id": 127,
+    "name": "Heirloom Rice",
+    "type": "Cereal",
+    "variety": "Heirloom",
+    "days_to_maturity": 179,
+    "optimal_temp": "22-31\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.2-7.0"
+  },
+  {
+    "id": 128,
+    "name": "GMO Rice",
+    "type": "Cereal",
+    "variety": "GMO",
+    "days_to_maturity": 129,
+    "optimal_temp": "23-33\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.7-7.5"
+  },
+  {
+    "id": 129,
+    "name": "Organic Rice",
+    "type": "Cereal",
+    "variety": "Organic",
+    "days_to_maturity": 168,
+    "optimal_temp": "21-34\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.3-7.1"
+  },
+  {
+    "id": 130,
+    "name": "Dwarf Rice",
+    "type": "Cereal",
+    "variety": "Dwarf",
+    "days_to_maturity": 130,
+    "optimal_temp": "23-32\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.5-7.5"
+  },
+  {
+    "id": 131,
+    "name": "Giant Rice",
+    "type": "Cereal",
+    "variety": "Giant",
+    "days_to_maturity": 123,
+    "optimal_temp": "19-35\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.0-6.6"
+  },
+  {
+    "id": 132,
+    "name": "Climbing Rice",
+    "type": "Cereal",
+    "variety": "Climbing",
+    "days_to_maturity": 75,
+    "optimal_temp": "22-29\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.8-7.5"
+  },
+  {
+    "id": 133,
+    "name": "Bush Rice",
+    "type": "Cereal",
+    "variety": "Bush",
+    "days_to_maturity": 68,
+    "optimal_temp": "23-26\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.4-6.6"
+  },
+  {
+    "id": 134,
+    "name": "Red Rice",
+    "type": "Cereal",
+    "variety": "Red",
+    "days_to_maturity": 151,
+    "optimal_temp": "25-35\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.0-7.2"
+  },
+  {
+    "id": 135,
+    "name": "Green Rice",
+    "type": "Cereal",
+    "variety": "Green",
+    "days_to_maturity": 105,
+    "optimal_temp": "19-29\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.5-7.5"
+  },
+  {
+    "id": 136,
+    "name": "Yellow Rice",
+    "type": "Cereal",
+    "variety": "Yellow",
+    "days_to_maturity": 161,
+    "optimal_temp": "23-30\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.1-6.9"
+  },
+  {
+    "id": 137,
+    "name": "Purple Rice",
+    "type": "Cereal",
+    "variety": "Purple",
+    "days_to_maturity": 157,
+    "optimal_temp": "20-27\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.1-7.2"
+  },
+  {
+    "id": 138,
+    "name": "White Rice",
+    "type": "Cereal",
+    "variety": "White",
+    "days_to_maturity": 85,
+    "optimal_temp": "23-29\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.4-7.3"
+  },
+  {
+    "id": 139,
+    "name": "Black Rice",
+    "type": "Cereal",
+    "variety": "Black",
+    "days_to_maturity": 134,
+    "optimal_temp": "25-33\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.4-6.9"
+  },
+  {
+    "id": 140,
+    "name": "Sweet Rice",
+    "type": "Cereal",
+    "variety": "Sweet",
+    "days_to_maturity": 109,
+    "optimal_temp": "25-29\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.9-6.8"
+  },
+  {
+    "id": 141,
+    "name": "Bitter Rice",
+    "type": "Cereal",
+    "variety": "Bitter",
+    "days_to_maturity": 143,
+    "optimal_temp": "15-27\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.1-6.9"
+  },
+  {
+    "id": 142,
+    "name": "Spicy Rice",
+    "type": "Cereal",
+    "variety": "Spicy",
+    "days_to_maturity": 162,
+    "optimal_temp": "15-27\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.9-6.6"
+  },
+  {
+    "id": 143,
+    "name": "Aromatic Rice",
+    "type": "Cereal",
+    "variety": "Aromatic",
+    "days_to_maturity": 109,
+    "optimal_temp": "25-30\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.2-7.1"
+  },
+  {
+    "id": 144,
+    "name": "Medicinal Rice",
+    "type": "Cereal",
+    "variety": "Medicinal",
+    "days_to_maturity": 165,
+    "optimal_temp": "16-31\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.2-7.2"
+  },
+  {
+    "id": 145,
+    "name": "Ornamental Rice",
+    "type": "Cereal",
+    "variety": "Ornamental",
+    "days_to_maturity": 63,
+    "optimal_temp": "23-26\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.8-7.1"
+  },
+  {
+    "id": 146,
+    "name": "Fodder Rice",
+    "type": "Cereal",
+    "variety": "Fodder",
+    "days_to_maturity": 63,
+    "optimal_temp": "19-27\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.7-6.9"
+  },
+  {
+    "id": 147,
+    "name": "Industrial Rice",
+    "type": "Cereal",
+    "variety": "Industrial",
+    "days_to_maturity": 88,
+    "optimal_temp": "19-30\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.7-7.3"
+  },
+  {
+    "id": 148,
+    "name": "Wild Rice",
+    "type": "Cereal",
+    "variety": "Wild",
+    "days_to_maturity": 110,
+    "optimal_temp": "22-35\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.3-6.8"
+  },
+  {
+    "id": 149,
+    "name": "Improved Rice",
+    "type": "Cereal",
+    "variety": "Improved",
+    "days_to_maturity": 115,
+    "optimal_temp": "19-34\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.3-7.4"
+  },
+  {
+    "id": 150,
+    "name": "Local Rice",
+    "type": "Cereal",
+    "variety": "Local",
+    "days_to_maturity": 175,
+    "optimal_temp": "16-29\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.8-7.2"
+  },
+  {
+    "id": 151,
+    "name": "Early Maturing Coffee",
+    "type": "Beverage",
+    "variety": "Early Maturing",
+    "days_to_maturity": 115,
+    "optimal_temp": "17-33\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.2-7.0"
+  },
+  {
+    "id": 152,
+    "name": "Late Maturing Coffee",
+    "type": "Beverage",
+    "variety": "Late Maturing",
+    "days_to_maturity": 133,
+    "optimal_temp": "24-27\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.6-7.0"
+  },
+  {
+    "id": 153,
+    "name": "Drought Resistant Coffee",
+    "type": "Beverage",
+    "variety": "Drought Resistant",
+    "days_to_maturity": 135,
+    "optimal_temp": "16-29\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.2-7.4"
+  },
+  {
+    "id": 154,
+    "name": "Disease Resistant Coffee",
+    "type": "Beverage",
+    "variety": "Disease Resistant",
+    "days_to_maturity": 95,
+    "optimal_temp": "23-28\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.3-6.8"
+  },
+  {
+    "id": 155,
+    "name": "High Yield Coffee",
+    "type": "Beverage",
+    "variety": "High Yield",
+    "days_to_maturity": 74,
+    "optimal_temp": "17-26\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.2-7.4"
+  },
+  {
+    "id": 156,
+    "name": "Hybrid Coffee",
+    "type": "Beverage",
+    "variety": "Hybrid",
+    "days_to_maturity": 134,
+    "optimal_temp": "21-30\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.4-6.7"
+  },
+  {
+    "id": 157,
+    "name": "Heirloom Coffee",
+    "type": "Beverage",
+    "variety": "Heirloom",
+    "days_to_maturity": 97,
+    "optimal_temp": "21-33\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.3-6.7"
+  },
+  {
+    "id": 158,
+    "name": "GMO Coffee",
+    "type": "Beverage",
+    "variety": "GMO",
+    "days_to_maturity": 116,
+    "optimal_temp": "17-27\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.5-6.6"
+  },
+  {
+    "id": 159,
+    "name": "Organic Coffee",
+    "type": "Beverage",
+    "variety": "Organic",
+    "days_to_maturity": 79,
+    "optimal_temp": "23-27\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.6-7.2"
+  },
+  {
+    "id": 160,
+    "name": "Dwarf Coffee",
+    "type": "Beverage",
+    "variety": "Dwarf",
+    "days_to_maturity": 95,
+    "optimal_temp": "25-26\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.7-6.7"
+  },
+  {
+    "id": 161,
+    "name": "Giant Coffee",
+    "type": "Beverage",
+    "variety": "Giant",
+    "days_to_maturity": 98,
+    "optimal_temp": "21-28\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.3-6.7"
+  },
+  {
+    "id": 162,
+    "name": "Climbing Coffee",
+    "type": "Beverage",
+    "variety": "Climbing",
+    "days_to_maturity": 171,
+    "optimal_temp": "22-30\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.7-7.0"
+  },
+  {
+    "id": 163,
+    "name": "Bush Coffee",
+    "type": "Beverage",
+    "variety": "Bush",
+    "days_to_maturity": 123,
+    "optimal_temp": "15-34\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.5-7.3"
+  },
+  {
+    "id": 164,
+    "name": "Red Coffee",
+    "type": "Beverage",
+    "variety": "Red",
+    "days_to_maturity": 124,
+    "optimal_temp": "17-34\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.2-7.1"
+  },
+  {
+    "id": 165,
+    "name": "Green Coffee",
+    "type": "Beverage",
+    "variety": "Green",
+    "days_to_maturity": 158,
+    "optimal_temp": "21-28\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.0-7.1"
+  },
+  {
+    "id": 166,
+    "name": "Yellow Coffee",
+    "type": "Beverage",
+    "variety": "Yellow",
+    "days_to_maturity": 109,
+    "optimal_temp": "21-28\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.8-6.9"
+  },
+  {
+    "id": 167,
+    "name": "Purple Coffee",
+    "type": "Beverage",
+    "variety": "Purple",
+    "days_to_maturity": 149,
+    "optimal_temp": "22-31\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.8-7.2"
+  },
+  {
+    "id": 168,
+    "name": "White Coffee",
+    "type": "Beverage",
+    "variety": "White",
+    "days_to_maturity": 107,
+    "optimal_temp": "25-30\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.1-7.4"
+  },
+  {
+    "id": 169,
+    "name": "Black Coffee",
+    "type": "Beverage",
+    "variety": "Black",
+    "days_to_maturity": 156,
+    "optimal_temp": "19-29\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.5-7.4"
+  },
+  {
+    "id": 170,
+    "name": "Sweet Coffee",
+    "type": "Beverage",
+    "variety": "Sweet",
+    "days_to_maturity": 143,
+    "optimal_temp": "21-34\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.1-7.2"
+  },
+  {
+    "id": 171,
+    "name": "Bitter Coffee",
+    "type": "Beverage",
+    "variety": "Bitter",
+    "days_to_maturity": 76,
+    "optimal_temp": "16-26\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.5-7.2"
+  },
+  {
+    "id": 172,
+    "name": "Spicy Coffee",
+    "type": "Beverage",
+    "variety": "Spicy",
+    "days_to_maturity": 61,
+    "optimal_temp": "25-35\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.0-7.1"
+  },
+  {
+    "id": 173,
+    "name": "Aromatic Coffee",
+    "type": "Beverage",
+    "variety": "Aromatic",
+    "days_to_maturity": 128,
+    "optimal_temp": "15-31\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.0-7.4"
+  },
+  {
+    "id": 174,
+    "name": "Medicinal Coffee",
+    "type": "Beverage",
+    "variety": "Medicinal",
+    "days_to_maturity": 148,
+    "optimal_temp": "16-26\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.8-7.4"
+  },
+  {
+    "id": 175,
+    "name": "Ornamental Coffee",
+    "type": "Beverage",
+    "variety": "Ornamental",
+    "days_to_maturity": 166,
+    "optimal_temp": "24-32\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.7-7.3"
+  },
+  {
+    "id": 176,
+    "name": "Fodder Coffee",
+    "type": "Beverage",
+    "variety": "Fodder",
+    "days_to_maturity": 71,
+    "optimal_temp": "15-28\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.0-7.0"
+  },
+  {
+    "id": 177,
+    "name": "Industrial Coffee",
+    "type": "Beverage",
+    "variety": "Industrial",
+    "days_to_maturity": 162,
+    "optimal_temp": "21-28\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.6-7.3"
+  },
+  {
+    "id": 178,
+    "name": "Wild Coffee",
+    "type": "Beverage",
+    "variety": "Wild",
+    "days_to_maturity": 129,
+    "optimal_temp": "18-34\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.5-7.2"
+  },
+  {
+    "id": 179,
+    "name": "Improved Coffee",
+    "type": "Beverage",
+    "variety": "Improved",
+    "days_to_maturity": 174,
+    "optimal_temp": "24-35\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.9-6.9"
+  },
+  {
+    "id": 180,
+    "name": "Local Coffee",
+    "type": "Beverage",
+    "variety": "Local",
+    "days_to_maturity": 172,
+    "optimal_temp": "19-31\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.1-6.7"
+  },
+  {
+    "id": 181,
+    "name": "Early Maturing Tea",
+    "type": "Beverage",
+    "variety": "Early Maturing",
+    "days_to_maturity": 116,
+    "optimal_temp": "25-34\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.7-7.4"
+  },
+  {
+    "id": 182,
+    "name": "Late Maturing Tea",
+    "type": "Beverage",
+    "variety": "Late Maturing",
+    "days_to_maturity": 173,
+    "optimal_temp": "23-29\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.0-7.2"
+  },
+  {
+    "id": 183,
+    "name": "Drought Resistant Tea",
+    "type": "Beverage",
+    "variety": "Drought Resistant",
+    "days_to_maturity": 165,
+    "optimal_temp": "18-29\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.4-7.0"
+  },
+  {
+    "id": 184,
+    "name": "Disease Resistant Tea",
+    "type": "Beverage",
+    "variety": "Disease Resistant",
+    "days_to_maturity": 76,
+    "optimal_temp": "18-31\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.9-7.0"
+  },
+  {
+    "id": 185,
+    "name": "High Yield Tea",
+    "type": "Beverage",
+    "variety": "High Yield",
+    "days_to_maturity": 62,
+    "optimal_temp": "21-30\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.0-7.5"
+  },
+  {
+    "id": 186,
+    "name": "Hybrid Tea",
+    "type": "Beverage",
+    "variety": "Hybrid",
+    "days_to_maturity": 129,
+    "optimal_temp": "16-35\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.3-6.7"
+  },
+  {
+    "id": 187,
+    "name": "Heirloom Tea",
+    "type": "Beverage",
+    "variety": "Heirloom",
+    "days_to_maturity": 125,
+    "optimal_temp": "20-33\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.5-7.0"
+  },
+  {
+    "id": 188,
+    "name": "GMO Tea",
+    "type": "Beverage",
+    "variety": "GMO",
+    "days_to_maturity": 180,
+    "optimal_temp": "16-33\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.9-7.3"
+  },
+  {
+    "id": 189,
+    "name": "Organic Tea",
+    "type": "Beverage",
+    "variety": "Organic",
+    "days_to_maturity": 121,
+    "optimal_temp": "19-26\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.7-7.2"
+  },
+  {
+    "id": 190,
+    "name": "Dwarf Tea",
+    "type": "Beverage",
+    "variety": "Dwarf",
+    "days_to_maturity": 121,
+    "optimal_temp": "21-29\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.8-6.7"
+  },
+  {
+    "id": 191,
+    "name": "Giant Tea",
+    "type": "Beverage",
+    "variety": "Giant",
+    "days_to_maturity": 92,
+    "optimal_temp": "18-35\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.7-6.9"
+  },
+  {
+    "id": 192,
+    "name": "Climbing Tea",
+    "type": "Beverage",
+    "variety": "Climbing",
+    "days_to_maturity": 162,
+    "optimal_temp": "25-33\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.4-7.2"
+  },
+  {
+    "id": 193,
+    "name": "Bush Tea",
+    "type": "Beverage",
+    "variety": "Bush",
+    "days_to_maturity": 109,
+    "optimal_temp": "15-30\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.6-6.7"
+  },
+  {
+    "id": 194,
+    "name": "Red Tea",
+    "type": "Beverage",
+    "variety": "Red",
+    "days_to_maturity": 141,
+    "optimal_temp": "19-28\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.8-7.0"
+  },
+  {
+    "id": 195,
+    "name": "Green Tea",
+    "type": "Beverage",
+    "variety": "Green",
+    "days_to_maturity": 174,
+    "optimal_temp": "15-28\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.8-7.1"
+  },
+  {
+    "id": 196,
+    "name": "Yellow Tea",
+    "type": "Beverage",
+    "variety": "Yellow",
+    "days_to_maturity": 163,
+    "optimal_temp": "23-31\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.5-7.0"
+  },
+  {
+    "id": 197,
+    "name": "Purple Tea",
+    "type": "Beverage",
+    "variety": "Purple",
+    "days_to_maturity": 132,
+    "optimal_temp": "21-30\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.5-6.7"
+  },
+  {
+    "id": 198,
+    "name": "White Tea",
+    "type": "Beverage",
+    "variety": "White",
+    "days_to_maturity": 129,
+    "optimal_temp": "17-27\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.2-6.7"
+  },
+  {
+    "id": 199,
+    "name": "Black Tea",
+    "type": "Beverage",
+    "variety": "Black",
+    "days_to_maturity": 99,
+    "optimal_temp": "20-26\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.0-7.5"
+  },
+  {
+    "id": 200,
+    "name": "Sweet Tea",
+    "type": "Beverage",
+    "variety": "Sweet",
+    "days_to_maturity": 141,
+    "optimal_temp": "16-33\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.0-6.9"
+  },
+  {
+    "id": 201,
+    "name": "Bitter Tea",
+    "type": "Beverage",
+    "variety": "Bitter",
+    "days_to_maturity": 163,
+    "optimal_temp": "19-31\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.8-6.9"
+  },
+  {
+    "id": 202,
+    "name": "Spicy Tea",
+    "type": "Beverage",
+    "variety": "Spicy",
+    "days_to_maturity": 131,
+    "optimal_temp": "20-27\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.7-7.0"
+  },
+  {
+    "id": 203,
+    "name": "Aromatic Tea",
+    "type": "Beverage",
+    "variety": "Aromatic",
+    "days_to_maturity": 175,
+    "optimal_temp": "22-32\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.8-7.5"
+  },
+  {
+    "id": 204,
+    "name": "Medicinal Tea",
+    "type": "Beverage",
+    "variety": "Medicinal",
+    "days_to_maturity": 169,
+    "optimal_temp": "17-34\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.9-6.6"
+  },
+  {
+    "id": 205,
+    "name": "Ornamental Tea",
+    "type": "Beverage",
+    "variety": "Ornamental",
+    "days_to_maturity": 141,
+    "optimal_temp": "24-33\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.3-7.2"
+  },
+  {
+    "id": 206,
+    "name": "Fodder Tea",
+    "type": "Beverage",
+    "variety": "Fodder",
+    "days_to_maturity": 97,
+    "optimal_temp": "17-32\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.3-6.7"
+  },
+  {
+    "id": 207,
+    "name": "Industrial Tea",
+    "type": "Beverage",
+    "variety": "Industrial",
+    "days_to_maturity": 175,
+    "optimal_temp": "20-29\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.3-7.0"
+  },
+  {
+    "id": 208,
+    "name": "Wild Tea",
+    "type": "Beverage",
+    "variety": "Wild",
+    "days_to_maturity": 166,
+    "optimal_temp": "23-33\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.7-6.8"
+  },
+  {
+    "id": 209,
+    "name": "Improved Tea",
+    "type": "Beverage",
+    "variety": "Improved",
+    "days_to_maturity": 74,
+    "optimal_temp": "24-31\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.3-7.3"
+  },
+  {
+    "id": 210,
+    "name": "Local Tea",
+    "type": "Beverage",
+    "variety": "Local",
+    "days_to_maturity": 178,
+    "optimal_temp": "15-31\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.9-6.9"
+  },
+  {
+    "id": 211,
+    "name": "Early Maturing Cotton",
+    "type": "Fiber",
+    "variety": "Early Maturing",
+    "days_to_maturity": 77,
+    "optimal_temp": "19-29\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.9-6.7"
+  },
+  {
+    "id": 212,
+    "name": "Late Maturing Cotton",
+    "type": "Fiber",
+    "variety": "Late Maturing",
+    "days_to_maturity": 159,
+    "optimal_temp": "24-27\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.5-7.2"
+  },
+  {
+    "id": 213,
+    "name": "Drought Resistant Cotton",
+    "type": "Fiber",
+    "variety": "Drought Resistant",
+    "days_to_maturity": 76,
+    "optimal_temp": "20-28\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.5-7.0"
+  },
+  {
+    "id": 214,
+    "name": "Disease Resistant Cotton",
+    "type": "Fiber",
+    "variety": "Disease Resistant",
+    "days_to_maturity": 87,
+    "optimal_temp": "18-35\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.9-7.2"
+  },
+  {
+    "id": 215,
+    "name": "High Yield Cotton",
+    "type": "Fiber",
+    "variety": "High Yield",
+    "days_to_maturity": 131,
+    "optimal_temp": "18-31\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.3-7.2"
+  },
+  {
+    "id": 216,
+    "name": "Hybrid Cotton",
+    "type": "Fiber",
+    "variety": "Hybrid",
+    "days_to_maturity": 153,
+    "optimal_temp": "22-30\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.4-6.8"
+  },
+  {
+    "id": 217,
+    "name": "Heirloom Cotton",
+    "type": "Fiber",
+    "variety": "Heirloom",
+    "days_to_maturity": 124,
+    "optimal_temp": "21-27\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.9-6.9"
+  },
+  {
+    "id": 218,
+    "name": "GMO Cotton",
+    "type": "Fiber",
+    "variety": "GMO",
+    "days_to_maturity": 164,
+    "optimal_temp": "24-29\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.6-6.9"
+  },
+  {
+    "id": 219,
+    "name": "Organic Cotton",
+    "type": "Fiber",
+    "variety": "Organic",
+    "days_to_maturity": 175,
+    "optimal_temp": "21-26\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.5-6.7"
+  },
+  {
+    "id": 220,
+    "name": "Dwarf Cotton",
+    "type": "Fiber",
+    "variety": "Dwarf",
+    "days_to_maturity": 76,
+    "optimal_temp": "17-35\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.8-6.6"
+  },
+  {
+    "id": 221,
+    "name": "Giant Cotton",
+    "type": "Fiber",
+    "variety": "Giant",
+    "days_to_maturity": 112,
+    "optimal_temp": "16-33\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.2-7.0"
+  },
+  {
+    "id": 222,
+    "name": "Climbing Cotton",
+    "type": "Fiber",
+    "variety": "Climbing",
+    "days_to_maturity": 158,
+    "optimal_temp": "23-35\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.8-7.1"
+  },
+  {
+    "id": 223,
+    "name": "Bush Cotton",
+    "type": "Fiber",
+    "variety": "Bush",
+    "days_to_maturity": 123,
+    "optimal_temp": "16-28\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.6-7.3"
+  },
+  {
+    "id": 224,
+    "name": "Red Cotton",
+    "type": "Fiber",
+    "variety": "Red",
+    "days_to_maturity": 90,
+    "optimal_temp": "20-26\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.8-7.4"
+  },
+  {
+    "id": 225,
+    "name": "Green Cotton",
+    "type": "Fiber",
+    "variety": "Green",
+    "days_to_maturity": 97,
+    "optimal_temp": "24-29\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.7-6.7"
+  },
+  {
+    "id": 226,
+    "name": "Yellow Cotton",
+    "type": "Fiber",
+    "variety": "Yellow",
+    "days_to_maturity": 153,
+    "optimal_temp": "16-27\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.9-6.8"
+  },
+  {
+    "id": 227,
+    "name": "Purple Cotton",
+    "type": "Fiber",
+    "variety": "Purple",
+    "days_to_maturity": 175,
+    "optimal_temp": "20-32\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.6-7.0"
+  },
+  {
+    "id": 228,
+    "name": "White Cotton",
+    "type": "Fiber",
+    "variety": "White",
+    "days_to_maturity": 70,
+    "optimal_temp": "15-34\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.8-6.8"
+  },
+  {
+    "id": 229,
+    "name": "Black Cotton",
+    "type": "Fiber",
+    "variety": "Black",
+    "days_to_maturity": 136,
+    "optimal_temp": "18-34\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.5-7.5"
+  },
+  {
+    "id": 230,
+    "name": "Sweet Cotton",
+    "type": "Fiber",
+    "variety": "Sweet",
+    "days_to_maturity": 75,
+    "optimal_temp": "20-35\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.7-7.4"
+  },
+  {
+    "id": 231,
+    "name": "Bitter Cotton",
+    "type": "Fiber",
+    "variety": "Bitter",
+    "days_to_maturity": 123,
+    "optimal_temp": "22-31\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.0-7.2"
+  },
+  {
+    "id": 232,
+    "name": "Spicy Cotton",
+    "type": "Fiber",
+    "variety": "Spicy",
+    "days_to_maturity": 102,
+    "optimal_temp": "24-32\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.1-7.3"
+  },
+  {
+    "id": 233,
+    "name": "Aromatic Cotton",
+    "type": "Fiber",
+    "variety": "Aromatic",
+    "days_to_maturity": 180,
+    "optimal_temp": "17-33\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "5.9-6.7"
+  },
+  {
+    "id": 234,
+    "name": "Medicinal Cotton",
+    "type": "Fiber",
+    "variety": "Medicinal",
+    "days_to_maturity": 102,
+    "optimal_temp": "23-31\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.9-6.7"
+  },
+  {
+    "id": 235,
+    "name": "Ornamental Cotton",
+    "type": "Fiber",
+    "variety": "Ornamental",
+    "days_to_maturity": 157,
+    "optimal_temp": "20-31\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.3-6.8"
+  },
+  {
+    "id": 236,
+    "name": "Fodder Cotton",
+    "type": "Fiber",
+    "variety": "Fodder",
+    "days_to_maturity": 64,
+    "optimal_temp": "19-31\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.0-7.1"
+  },
+  {
+    "id": 237,
+    "name": "Industrial Cotton",
+    "type": "Fiber",
+    "variety": "Industrial",
+    "days_to_maturity": 140,
+    "optimal_temp": "24-32\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.2-7.0"
+  },
+  {
+    "id": 238,
+    "name": "Wild Cotton",
+    "type": "Fiber",
+    "variety": "Wild",
+    "days_to_maturity": 88,
+    "optimal_temp": "20-27\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.0-6.8"
+  },
+  {
+    "id": 239,
+    "name": "Improved Cotton",
+    "type": "Fiber",
+    "variety": "Improved",
+    "days_to_maturity": 78,
+    "optimal_temp": "18-30\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.0-7.5"
+  },
+  {
+    "id": 240,
+    "name": "Local Cotton",
+    "type": "Fiber",
+    "variety": "Local",
+    "days_to_maturity": 156,
+    "optimal_temp": "23-26\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.1-7.4"
+  },
+  {
+    "id": 241,
+    "name": "Early Maturing Sugarcane",
+    "type": "Other",
+    "variety": "Early Maturing",
+    "days_to_maturity": 157,
+    "optimal_temp": "24-33\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.5-6.6"
+  },
+  {
+    "id": 242,
+    "name": "Late Maturing Sugarcane",
+    "type": "Other",
+    "variety": "Late Maturing",
+    "days_to_maturity": 128,
+    "optimal_temp": "19-28\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.2-7.0"
+  },
+  {
+    "id": 243,
+    "name": "Drought Resistant Sugarcane",
+    "type": "Other",
+    "variety": "Drought Resistant",
+    "days_to_maturity": 128,
+    "optimal_temp": "21-32\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.4-7.4"
+  },
+  {
+    "id": 244,
+    "name": "Disease Resistant Sugarcane",
+    "type": "Other",
+    "variety": "Disease Resistant",
+    "days_to_maturity": 99,
+    "optimal_temp": "20-34\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "5.7-6.8"
+  },
+  {
+    "id": 245,
+    "name": "High Yield Sugarcane",
+    "type": "Other",
+    "variety": "High Yield",
+    "days_to_maturity": 141,
+    "optimal_temp": "22-28\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.4-7.1"
+  },
+  {
+    "id": 246,
+    "name": "Hybrid Sugarcane",
+    "type": "Other",
+    "variety": "Hybrid",
+    "days_to_maturity": 139,
+    "optimal_temp": "18-29\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "6.5-7.4"
+  },
+  {
+    "id": 247,
+    "name": "Heirloom Sugarcane",
+    "type": "Other",
+    "variety": "Heirloom",
+    "days_to_maturity": 119,
+    "optimal_temp": "17-30\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.3-6.9"
+  },
+  {
+    "id": 248,
+    "name": "GMO Sugarcane",
+    "type": "Other",
+    "variety": "GMO",
+    "days_to_maturity": 139,
+    "optimal_temp": "25-34\u00b0C",
+    "water_requirement": "Low",
+    "soil_ph": "6.3-7.0"
+  },
+  {
+    "id": 249,
+    "name": "Organic Sugarcane",
+    "type": "Other",
+    "variety": "Organic",
+    "days_to_maturity": 171,
+    "optimal_temp": "17-34\u00b0C",
+    "water_requirement": "High",
+    "soil_ph": "5.6-7.2"
+  },
+  {
+    "id": 250,
+    "name": "Dwarf Sugarcane",
+    "type": "Other",
+    "variety": "Dwarf",
+    "days_to_maturity": 111,
+    "optimal_temp": "15-26\u00b0C",
+    "water_requirement": "Moderate",
+    "soil_ph": "6.3-7.0"
+  }
+]

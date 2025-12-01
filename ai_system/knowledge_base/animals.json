@@ -1,0 +1,2252 @@
+[
+  {
+    "id": 1,
+    "name": "Indigenous Black Cow",
+    "species": "Cow",
+    "breed": "Indigenous",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 2,
+    "name": "Indigenous White Cow",
+    "species": "Cow",
+    "breed": "Indigenous",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 3,
+    "name": "Indigenous Brown Cow",
+    "species": "Cow",
+    "breed": "Indigenous",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 4,
+    "name": "Indigenous Spotted Cow",
+    "species": "Cow",
+    "breed": "Indigenous",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 5,
+    "name": "Indigenous Red Cow",
+    "species": "Cow",
+    "breed": "Indigenous",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 6,
+    "name": "Indigenous Grey Cow",
+    "species": "Cow",
+    "breed": "Indigenous",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 7,
+    "name": "Indigenous Mixed Cow",
+    "species": "Cow",
+    "breed": "Indigenous",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 8,
+    "name": "Indigenous Golden Cow",
+    "species": "Cow",
+    "breed": "Indigenous",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 9,
+    "name": "Indigenous Silver Cow",
+    "species": "Cow",
+    "breed": "Indigenous",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 10,
+    "name": "Indigenous Cream Cow",
+    "species": "Cow",
+    "breed": "Indigenous",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 11,
+    "name": "Indigenous Tan Cow",
+    "species": "Cow",
+    "breed": "Indigenous",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 12,
+    "name": "Indigenous Piebald Cow",
+    "species": "Cow",
+    "breed": "Indigenous",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 13,
+    "name": "Exotic Black Cow",
+    "species": "Cow",
+    "breed": "Exotic",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 14,
+    "name": "Exotic White Cow",
+    "species": "Cow",
+    "breed": "Exotic",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 15,
+    "name": "Exotic Brown Cow",
+    "species": "Cow",
+    "breed": "Exotic",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 16,
+    "name": "Exotic Spotted Cow",
+    "species": "Cow",
+    "breed": "Exotic",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 17,
+    "name": "Exotic Red Cow",
+    "species": "Cow",
+    "breed": "Exotic",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 18,
+    "name": "Exotic Grey Cow",
+    "species": "Cow",
+    "breed": "Exotic",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 19,
+    "name": "Exotic Mixed Cow",
+    "species": "Cow",
+    "breed": "Exotic",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 20,
+    "name": "Exotic Golden Cow",
+    "species": "Cow",
+    "breed": "Exotic",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 21,
+    "name": "Exotic Silver Cow",
+    "species": "Cow",
+    "breed": "Exotic",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 22,
+    "name": "Exotic Cream Cow",
+    "species": "Cow",
+    "breed": "Exotic",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 23,
+    "name": "Exotic Tan Cow",
+    "species": "Cow",
+    "breed": "Exotic",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 24,
+    "name": "Exotic Piebald Cow",
+    "species": "Cow",
+    "breed": "Exotic",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 25,
+    "name": "Hybrid Black Cow",
+    "species": "Cow",
+    "breed": "Hybrid",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 26,
+    "name": "Hybrid White Cow",
+    "species": "Cow",
+    "breed": "Hybrid",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 27,
+    "name": "Hybrid Brown Cow",
+    "species": "Cow",
+    "breed": "Hybrid",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 28,
+    "name": "Hybrid Spotted Cow",
+    "species": "Cow",
+    "breed": "Hybrid",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 29,
+    "name": "Hybrid Red Cow",
+    "species": "Cow",
+    "breed": "Hybrid",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 30,
+    "name": "Hybrid Grey Cow",
+    "species": "Cow",
+    "breed": "Hybrid",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 31,
+    "name": "Hybrid Mixed Cow",
+    "species": "Cow",
+    "breed": "Hybrid",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 32,
+    "name": "Hybrid Golden Cow",
+    "species": "Cow",
+    "breed": "Hybrid",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 33,
+    "name": "Hybrid Silver Cow",
+    "species": "Cow",
+    "breed": "Hybrid",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 34,
+    "name": "Hybrid Cream Cow",
+    "species": "Cow",
+    "breed": "Hybrid",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 35,
+    "name": "Hybrid Tan Cow",
+    "species": "Cow",
+    "breed": "Hybrid",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 36,
+    "name": "Hybrid Piebald Cow",
+    "species": "Cow",
+    "breed": "Hybrid",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 37,
+    "name": "High Yield Black Cow",
+    "species": "Cow",
+    "breed": "High Yield",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 38,
+    "name": "High Yield White Cow",
+    "species": "Cow",
+    "breed": "High Yield",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 39,
+    "name": "High Yield Brown Cow",
+    "species": "Cow",
+    "breed": "High Yield",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 40,
+    "name": "High Yield Spotted Cow",
+    "species": "Cow",
+    "breed": "High Yield",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 41,
+    "name": "High Yield Red Cow",
+    "species": "Cow",
+    "breed": "High Yield",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 42,
+    "name": "High Yield Grey Cow",
+    "species": "Cow",
+    "breed": "High Yield",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 43,
+    "name": "High Yield Mixed Cow",
+    "species": "Cow",
+    "breed": "High Yield",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 44,
+    "name": "High Yield Golden Cow",
+    "species": "Cow",
+    "breed": "High Yield",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 45,
+    "name": "High Yield Silver Cow",
+    "species": "Cow",
+    "breed": "High Yield",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 46,
+    "name": "High Yield Cream Cow",
+    "species": "Cow",
+    "breed": "High Yield",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 47,
+    "name": "High Yield Tan Cow",
+    "species": "Cow",
+    "breed": "High Yield",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 48,
+    "name": "High Yield Piebald Cow",
+    "species": "Cow",
+    "breed": "High Yield",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 49,
+    "name": "Drought Resistant Black Cow",
+    "species": "Cow",
+    "breed": "Drought Resistant",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 50,
+    "name": "Drought Resistant White Cow",
+    "species": "Cow",
+    "breed": "Drought Resistant",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 51,
+    "name": "Drought Resistant Brown Cow",
+    "species": "Cow",
+    "breed": "Drought Resistant",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 52,
+    "name": "Drought Resistant Spotted Cow",
+    "species": "Cow",
+    "breed": "Drought Resistant",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 53,
+    "name": "Drought Resistant Red Cow",
+    "species": "Cow",
+    "breed": "Drought Resistant",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 54,
+    "name": "Drought Resistant Grey Cow",
+    "species": "Cow",
+    "breed": "Drought Resistant",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 55,
+    "name": "Drought Resistant Mixed Cow",
+    "species": "Cow",
+    "breed": "Drought Resistant",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 56,
+    "name": "Drought Resistant Golden Cow",
+    "species": "Cow",
+    "breed": "Drought Resistant",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 57,
+    "name": "Drought Resistant Silver Cow",
+    "species": "Cow",
+    "breed": "Drought Resistant",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 58,
+    "name": "Drought Resistant Cream Cow",
+    "species": "Cow",
+    "breed": "Drought Resistant",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 59,
+    "name": "Drought Resistant Tan Cow",
+    "species": "Cow",
+    "breed": "Drought Resistant",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 60,
+    "name": "Drought Resistant Piebald Cow",
+    "species": "Cow",
+    "breed": "Drought Resistant",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 61,
+    "name": "Fast Growing Black Cow",
+    "species": "Cow",
+    "breed": "Fast Growing",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 62,
+    "name": "Fast Growing White Cow",
+    "species": "Cow",
+    "breed": "Fast Growing",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 63,
+    "name": "Fast Growing Brown Cow",
+    "species": "Cow",
+    "breed": "Fast Growing",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 64,
+    "name": "Fast Growing Spotted Cow",
+    "species": "Cow",
+    "breed": "Fast Growing",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 65,
+    "name": "Fast Growing Red Cow",
+    "species": "Cow",
+    "breed": "Fast Growing",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 66,
+    "name": "Fast Growing Grey Cow",
+    "species": "Cow",
+    "breed": "Fast Growing",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 67,
+    "name": "Fast Growing Mixed Cow",
+    "species": "Cow",
+    "breed": "Fast Growing",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 68,
+    "name": "Fast Growing Golden Cow",
+    "species": "Cow",
+    "breed": "Fast Growing",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 69,
+    "name": "Fast Growing Silver Cow",
+    "species": "Cow",
+    "breed": "Fast Growing",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 70,
+    "name": "Fast Growing Cream Cow",
+    "species": "Cow",
+    "breed": "Fast Growing",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 71,
+    "name": "Fast Growing Tan Cow",
+    "species": "Cow",
+    "breed": "Fast Growing",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 72,
+    "name": "Fast Growing Piebald Cow",
+    "species": "Cow",
+    "breed": "Fast Growing",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 73,
+    "name": "Dual Purpose Black Cow",
+    "species": "Cow",
+    "breed": "Dual Purpose",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 74,
+    "name": "Dual Purpose White Cow",
+    "species": "Cow",
+    "breed": "Dual Purpose",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 75,
+    "name": "Dual Purpose Brown Cow",
+    "species": "Cow",
+    "breed": "Dual Purpose",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 76,
+    "name": "Dual Purpose Spotted Cow",
+    "species": "Cow",
+    "breed": "Dual Purpose",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 77,
+    "name": "Dual Purpose Red Cow",
+    "species": "Cow",
+    "breed": "Dual Purpose",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 78,
+    "name": "Dual Purpose Grey Cow",
+    "species": "Cow",
+    "breed": "Dual Purpose",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 79,
+    "name": "Dual Purpose Mixed Cow",
+    "species": "Cow",
+    "breed": "Dual Purpose",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 80,
+    "name": "Dual Purpose Golden Cow",
+    "species": "Cow",
+    "breed": "Dual Purpose",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 81,
+    "name": "Dual Purpose Silver Cow",
+    "species": "Cow",
+    "breed": "Dual Purpose",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 82,
+    "name": "Dual Purpose Cream Cow",
+    "species": "Cow",
+    "breed": "Dual Purpose",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 83,
+    "name": "Dual Purpose Tan Cow",
+    "species": "Cow",
+    "breed": "Dual Purpose",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 84,
+    "name": "Dual Purpose Piebald Cow",
+    "species": "Cow",
+    "breed": "Dual Purpose",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 85,
+    "name": "Ornamental Black Cow",
+    "species": "Cow",
+    "breed": "Ornamental",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 86,
+    "name": "Ornamental White Cow",
+    "species": "Cow",
+    "breed": "Ornamental",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 87,
+    "name": "Ornamental Brown Cow",
+    "species": "Cow",
+    "breed": "Ornamental",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 88,
+    "name": "Ornamental Spotted Cow",
+    "species": "Cow",
+    "breed": "Ornamental",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 89,
+    "name": "Ornamental Red Cow",
+    "species": "Cow",
+    "breed": "Ornamental",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 90,
+    "name": "Ornamental Grey Cow",
+    "species": "Cow",
+    "breed": "Ornamental",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 91,
+    "name": "Ornamental Mixed Cow",
+    "species": "Cow",
+    "breed": "Ornamental",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 92,
+    "name": "Ornamental Golden Cow",
+    "species": "Cow",
+    "breed": "Ornamental",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 93,
+    "name": "Ornamental Silver Cow",
+    "species": "Cow",
+    "breed": "Ornamental",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 94,
+    "name": "Ornamental Cream Cow",
+    "species": "Cow",
+    "breed": "Ornamental",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 95,
+    "name": "Ornamental Tan Cow",
+    "species": "Cow",
+    "breed": "Ornamental",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 96,
+    "name": "Ornamental Piebald Cow",
+    "species": "Cow",
+    "breed": "Ornamental",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 97,
+    "name": "Layer Black Cow",
+    "species": "Cow",
+    "breed": "Layer",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 98,
+    "name": "Layer White Cow",
+    "species": "Cow",
+    "breed": "Layer",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 99,
+    "name": "Layer Brown Cow",
+    "species": "Cow",
+    "breed": "Layer",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 100,
+    "name": "Layer Spotted Cow",
+    "species": "Cow",
+    "breed": "Layer",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 101,
+    "name": "Layer Red Cow",
+    "species": "Cow",
+    "breed": "Layer",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 102,
+    "name": "Layer Grey Cow",
+    "species": "Cow",
+    "breed": "Layer",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 103,
+    "name": "Layer Mixed Cow",
+    "species": "Cow",
+    "breed": "Layer",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 104,
+    "name": "Layer Golden Cow",
+    "species": "Cow",
+    "breed": "Layer",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 105,
+    "name": "Layer Silver Cow",
+    "species": "Cow",
+    "breed": "Layer",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 106,
+    "name": "Layer Cream Cow",
+    "species": "Cow",
+    "breed": "Layer",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 107,
+    "name": "Layer Tan Cow",
+    "species": "Cow",
+    "breed": "Layer",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 108,
+    "name": "Layer Piebald Cow",
+    "species": "Cow",
+    "breed": "Layer",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 109,
+    "name": "Broiler Black Cow",
+    "species": "Cow",
+    "breed": "Broiler",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 110,
+    "name": "Broiler White Cow",
+    "species": "Cow",
+    "breed": "Broiler",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 111,
+    "name": "Broiler Brown Cow",
+    "species": "Cow",
+    "breed": "Broiler",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 112,
+    "name": "Broiler Spotted Cow",
+    "species": "Cow",
+    "breed": "Broiler",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 113,
+    "name": "Broiler Red Cow",
+    "species": "Cow",
+    "breed": "Broiler",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 114,
+    "name": "Broiler Grey Cow",
+    "species": "Cow",
+    "breed": "Broiler",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 115,
+    "name": "Broiler Mixed Cow",
+    "species": "Cow",
+    "breed": "Broiler",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 116,
+    "name": "Broiler Golden Cow",
+    "species": "Cow",
+    "breed": "Broiler",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 117,
+    "name": "Broiler Silver Cow",
+    "species": "Cow",
+    "breed": "Broiler",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 118,
+    "name": "Broiler Cream Cow",
+    "species": "Cow",
+    "breed": "Broiler",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 119,
+    "name": "Broiler Tan Cow",
+    "species": "Cow",
+    "breed": "Broiler",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 120,
+    "name": "Broiler Piebald Cow",
+    "species": "Cow",
+    "breed": "Broiler",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 121,
+    "name": "Dairy Black Cow",
+    "species": "Cow",
+    "breed": "Dairy",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 122,
+    "name": "Dairy White Cow",
+    "species": "Cow",
+    "breed": "Dairy",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 123,
+    "name": "Dairy Brown Cow",
+    "species": "Cow",
+    "breed": "Dairy",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 124,
+    "name": "Dairy Spotted Cow",
+    "species": "Cow",
+    "breed": "Dairy",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 125,
+    "name": "Dairy Red Cow",
+    "species": "Cow",
+    "breed": "Dairy",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 126,
+    "name": "Dairy Grey Cow",
+    "species": "Cow",
+    "breed": "Dairy",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 127,
+    "name": "Dairy Mixed Cow",
+    "species": "Cow",
+    "breed": "Dairy",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 128,
+    "name": "Dairy Golden Cow",
+    "species": "Cow",
+    "breed": "Dairy",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 129,
+    "name": "Dairy Silver Cow",
+    "species": "Cow",
+    "breed": "Dairy",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 130,
+    "name": "Dairy Cream Cow",
+    "species": "Cow",
+    "breed": "Dairy",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 131,
+    "name": "Dairy Tan Cow",
+    "species": "Cow",
+    "breed": "Dairy",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 132,
+    "name": "Dairy Piebald Cow",
+    "species": "Cow",
+    "breed": "Dairy",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 133,
+    "name": "Beef Black Cow",
+    "species": "Cow",
+    "breed": "Beef",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 134,
+    "name": "Beef White Cow",
+    "species": "Cow",
+    "breed": "Beef",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 135,
+    "name": "Beef Brown Cow",
+    "species": "Cow",
+    "breed": "Beef",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 136,
+    "name": "Beef Spotted Cow",
+    "species": "Cow",
+    "breed": "Beef",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 137,
+    "name": "Beef Red Cow",
+    "species": "Cow",
+    "breed": "Beef",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 138,
+    "name": "Beef Grey Cow",
+    "species": "Cow",
+    "breed": "Beef",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 139,
+    "name": "Beef Mixed Cow",
+    "species": "Cow",
+    "breed": "Beef",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 140,
+    "name": "Beef Golden Cow",
+    "species": "Cow",
+    "breed": "Beef",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 141,
+    "name": "Beef Silver Cow",
+    "species": "Cow",
+    "breed": "Beef",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 142,
+    "name": "Beef Cream Cow",
+    "species": "Cow",
+    "breed": "Beef",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 143,
+    "name": "Beef Tan Cow",
+    "species": "Cow",
+    "breed": "Beef",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 144,
+    "name": "Beef Piebald Cow",
+    "species": "Cow",
+    "breed": "Beef",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 145,
+    "name": "Wool Black Cow",
+    "species": "Cow",
+    "breed": "Wool",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 146,
+    "name": "Wool White Cow",
+    "species": "Cow",
+    "breed": "Wool",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 147,
+    "name": "Wool Brown Cow",
+    "species": "Cow",
+    "breed": "Wool",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 148,
+    "name": "Wool Spotted Cow",
+    "species": "Cow",
+    "breed": "Wool",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 149,
+    "name": "Wool Red Cow",
+    "species": "Cow",
+    "breed": "Wool",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 150,
+    "name": "Wool Grey Cow",
+    "species": "Cow",
+    "breed": "Wool",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 151,
+    "name": "Wool Mixed Cow",
+    "species": "Cow",
+    "breed": "Wool",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 152,
+    "name": "Wool Golden Cow",
+    "species": "Cow",
+    "breed": "Wool",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 153,
+    "name": "Wool Silver Cow",
+    "species": "Cow",
+    "breed": "Wool",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 154,
+    "name": "Wool Cream Cow",
+    "species": "Cow",
+    "breed": "Wool",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 155,
+    "name": "Wool Tan Cow",
+    "species": "Cow",
+    "breed": "Wool",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 156,
+    "name": "Wool Piebald Cow",
+    "species": "Cow",
+    "breed": "Wool",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 157,
+    "name": "Draft Black Cow",
+    "species": "Cow",
+    "breed": "Draft",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 158,
+    "name": "Draft White Cow",
+    "species": "Cow",
+    "breed": "Draft",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 159,
+    "name": "Draft Brown Cow",
+    "species": "Cow",
+    "breed": "Draft",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 160,
+    "name": "Draft Spotted Cow",
+    "species": "Cow",
+    "breed": "Draft",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 161,
+    "name": "Draft Red Cow",
+    "species": "Cow",
+    "breed": "Draft",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 162,
+    "name": "Draft Grey Cow",
+    "species": "Cow",
+    "breed": "Draft",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 163,
+    "name": "Draft Mixed Cow",
+    "species": "Cow",
+    "breed": "Draft",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 164,
+    "name": "Draft Golden Cow",
+    "species": "Cow",
+    "breed": "Draft",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 165,
+    "name": "Draft Silver Cow",
+    "species": "Cow",
+    "breed": "Draft",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 166,
+    "name": "Draft Cream Cow",
+    "species": "Cow",
+    "breed": "Draft",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 167,
+    "name": "Draft Tan Cow",
+    "species": "Cow",
+    "breed": "Draft",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 168,
+    "name": "Draft Piebald Cow",
+    "species": "Cow",
+    "breed": "Draft",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 169,
+    "name": "Indigenous Black Goat",
+    "species": "Goat",
+    "breed": "Indigenous",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 170,
+    "name": "Indigenous White Goat",
+    "species": "Goat",
+    "breed": "Indigenous",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 171,
+    "name": "Indigenous Brown Goat",
+    "species": "Goat",
+    "breed": "Indigenous",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 172,
+    "name": "Indigenous Spotted Goat",
+    "species": "Goat",
+    "breed": "Indigenous",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 173,
+    "name": "Indigenous Red Goat",
+    "species": "Goat",
+    "breed": "Indigenous",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 174,
+    "name": "Indigenous Grey Goat",
+    "species": "Goat",
+    "breed": "Indigenous",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 175,
+    "name": "Indigenous Mixed Goat",
+    "species": "Goat",
+    "breed": "Indigenous",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 176,
+    "name": "Indigenous Golden Goat",
+    "species": "Goat",
+    "breed": "Indigenous",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 177,
+    "name": "Indigenous Silver Goat",
+    "species": "Goat",
+    "breed": "Indigenous",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 178,
+    "name": "Indigenous Cream Goat",
+    "species": "Goat",
+    "breed": "Indigenous",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 179,
+    "name": "Indigenous Tan Goat",
+    "species": "Goat",
+    "breed": "Indigenous",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 180,
+    "name": "Indigenous Piebald Goat",
+    "species": "Goat",
+    "breed": "Indigenous",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 181,
+    "name": "Exotic Black Goat",
+    "species": "Goat",
+    "breed": "Exotic",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 182,
+    "name": "Exotic White Goat",
+    "species": "Goat",
+    "breed": "Exotic",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 183,
+    "name": "Exotic Brown Goat",
+    "species": "Goat",
+    "breed": "Exotic",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 184,
+    "name": "Exotic Spotted Goat",
+    "species": "Goat",
+    "breed": "Exotic",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 185,
+    "name": "Exotic Red Goat",
+    "species": "Goat",
+    "breed": "Exotic",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 186,
+    "name": "Exotic Grey Goat",
+    "species": "Goat",
+    "breed": "Exotic",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 187,
+    "name": "Exotic Mixed Goat",
+    "species": "Goat",
+    "breed": "Exotic",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 188,
+    "name": "Exotic Golden Goat",
+    "species": "Goat",
+    "breed": "Exotic",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 189,
+    "name": "Exotic Silver Goat",
+    "species": "Goat",
+    "breed": "Exotic",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 190,
+    "name": "Exotic Cream Goat",
+    "species": "Goat",
+    "breed": "Exotic",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 191,
+    "name": "Exotic Tan Goat",
+    "species": "Goat",
+    "breed": "Exotic",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 192,
+    "name": "Exotic Piebald Goat",
+    "species": "Goat",
+    "breed": "Exotic",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 193,
+    "name": "Hybrid Black Goat",
+    "species": "Goat",
+    "breed": "Hybrid",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 194,
+    "name": "Hybrid White Goat",
+    "species": "Goat",
+    "breed": "Hybrid",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 195,
+    "name": "Hybrid Brown Goat",
+    "species": "Goat",
+    "breed": "Hybrid",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 196,
+    "name": "Hybrid Spotted Goat",
+    "species": "Goat",
+    "breed": "Hybrid",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 197,
+    "name": "Hybrid Red Goat",
+    "species": "Goat",
+    "breed": "Hybrid",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 198,
+    "name": "Hybrid Grey Goat",
+    "species": "Goat",
+    "breed": "Hybrid",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 199,
+    "name": "Hybrid Mixed Goat",
+    "species": "Goat",
+    "breed": "Hybrid",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 200,
+    "name": "Hybrid Golden Goat",
+    "species": "Goat",
+    "breed": "Hybrid",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 201,
+    "name": "Hybrid Silver Goat",
+    "species": "Goat",
+    "breed": "Hybrid",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 202,
+    "name": "Hybrid Cream Goat",
+    "species": "Goat",
+    "breed": "Hybrid",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 203,
+    "name": "Hybrid Tan Goat",
+    "species": "Goat",
+    "breed": "Hybrid",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 204,
+    "name": "Hybrid Piebald Goat",
+    "species": "Goat",
+    "breed": "Hybrid",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 205,
+    "name": "High Yield Black Goat",
+    "species": "Goat",
+    "breed": "High Yield",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 206,
+    "name": "High Yield White Goat",
+    "species": "Goat",
+    "breed": "High Yield",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 207,
+    "name": "High Yield Brown Goat",
+    "species": "Goat",
+    "breed": "High Yield",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 208,
+    "name": "High Yield Spotted Goat",
+    "species": "Goat",
+    "breed": "High Yield",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 209,
+    "name": "High Yield Red Goat",
+    "species": "Goat",
+    "breed": "High Yield",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 210,
+    "name": "High Yield Grey Goat",
+    "species": "Goat",
+    "breed": "High Yield",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 211,
+    "name": "High Yield Mixed Goat",
+    "species": "Goat",
+    "breed": "High Yield",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 212,
+    "name": "High Yield Golden Goat",
+    "species": "Goat",
+    "breed": "High Yield",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 213,
+    "name": "High Yield Silver Goat",
+    "species": "Goat",
+    "breed": "High Yield",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 214,
+    "name": "High Yield Cream Goat",
+    "species": "Goat",
+    "breed": "High Yield",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 215,
+    "name": "High Yield Tan Goat",
+    "species": "Goat",
+    "breed": "High Yield",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 216,
+    "name": "High Yield Piebald Goat",
+    "species": "Goat",
+    "breed": "High Yield",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 217,
+    "name": "Drought Resistant Black Goat",
+    "species": "Goat",
+    "breed": "Drought Resistant",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 218,
+    "name": "Drought Resistant White Goat",
+    "species": "Goat",
+    "breed": "Drought Resistant",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 219,
+    "name": "Drought Resistant Brown Goat",
+    "species": "Goat",
+    "breed": "Drought Resistant",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 220,
+    "name": "Drought Resistant Spotted Goat",
+    "species": "Goat",
+    "breed": "Drought Resistant",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 221,
+    "name": "Drought Resistant Red Goat",
+    "species": "Goat",
+    "breed": "Drought Resistant",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 222,
+    "name": "Drought Resistant Grey Goat",
+    "species": "Goat",
+    "breed": "Drought Resistant",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 223,
+    "name": "Drought Resistant Mixed Goat",
+    "species": "Goat",
+    "breed": "Drought Resistant",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 224,
+    "name": "Drought Resistant Golden Goat",
+    "species": "Goat",
+    "breed": "Drought Resistant",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 225,
+    "name": "Drought Resistant Silver Goat",
+    "species": "Goat",
+    "breed": "Drought Resistant",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 226,
+    "name": "Drought Resistant Cream Goat",
+    "species": "Goat",
+    "breed": "Drought Resistant",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 227,
+    "name": "Drought Resistant Tan Goat",
+    "species": "Goat",
+    "breed": "Drought Resistant",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 228,
+    "name": "Drought Resistant Piebald Goat",
+    "species": "Goat",
+    "breed": "Drought Resistant",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 229,
+    "name": "Fast Growing Black Goat",
+    "species": "Goat",
+    "breed": "Fast Growing",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 230,
+    "name": "Fast Growing White Goat",
+    "species": "Goat",
+    "breed": "Fast Growing",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 231,
+    "name": "Fast Growing Brown Goat",
+    "species": "Goat",
+    "breed": "Fast Growing",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 232,
+    "name": "Fast Growing Spotted Goat",
+    "species": "Goat",
+    "breed": "Fast Growing",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 233,
+    "name": "Fast Growing Red Goat",
+    "species": "Goat",
+    "breed": "Fast Growing",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 234,
+    "name": "Fast Growing Grey Goat",
+    "species": "Goat",
+    "breed": "Fast Growing",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 235,
+    "name": "Fast Growing Mixed Goat",
+    "species": "Goat",
+    "breed": "Fast Growing",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 236,
+    "name": "Fast Growing Golden Goat",
+    "species": "Goat",
+    "breed": "Fast Growing",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 237,
+    "name": "Fast Growing Silver Goat",
+    "species": "Goat",
+    "breed": "Fast Growing",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 238,
+    "name": "Fast Growing Cream Goat",
+    "species": "Goat",
+    "breed": "Fast Growing",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 239,
+    "name": "Fast Growing Tan Goat",
+    "species": "Goat",
+    "breed": "Fast Growing",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 240,
+    "name": "Fast Growing Piebald Goat",
+    "species": "Goat",
+    "breed": "Fast Growing",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 241,
+    "name": "Dual Purpose Black Goat",
+    "species": "Goat",
+    "breed": "Dual Purpose",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 242,
+    "name": "Dual Purpose White Goat",
+    "species": "Goat",
+    "breed": "Dual Purpose",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 243,
+    "name": "Dual Purpose Brown Goat",
+    "species": "Goat",
+    "breed": "Dual Purpose",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 244,
+    "name": "Dual Purpose Spotted Goat",
+    "species": "Goat",
+    "breed": "Dual Purpose",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 245,
+    "name": "Dual Purpose Red Goat",
+    "species": "Goat",
+    "breed": "Dual Purpose",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 246,
+    "name": "Dual Purpose Grey Goat",
+    "species": "Goat",
+    "breed": "Dual Purpose",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 247,
+    "name": "Dual Purpose Mixed Goat",
+    "species": "Goat",
+    "breed": "Dual Purpose",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 248,
+    "name": "Dual Purpose Golden Goat",
+    "species": "Goat",
+    "breed": "Dual Purpose",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 249,
+    "name": "Dual Purpose Silver Goat",
+    "species": "Goat",
+    "breed": "Dual Purpose",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  },
+  {
+    "id": 250,
+    "name": "Dual Purpose Cream Goat",
+    "species": "Goat",
+    "breed": "Dual Purpose",
+    "purpose": "Milk/Eggs/Honey/Labor",
+    "care": "Provide clean water, shelter, and vaccination.",
+    "diet": "Grass, hay, grains, or commercial feed."
+  }
+]

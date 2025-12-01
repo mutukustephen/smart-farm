@@ -1,0 +1,3502 @@
+[
+  {
+    "id": 1,
+    "name": "Red Aphid",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 2,
+    "name": "Green Aphid",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 3,
+    "name": "Black Aphid",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 4,
+    "name": "White Aphid",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 5,
+    "name": "Spotted Aphid",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 6,
+    "name": "Striped Aphid",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 7,
+    "name": "Common Aphid",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 8,
+    "name": "Giant Aphid",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 9,
+    "name": "Lesser Aphid",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 10,
+    "name": "Greater Aphid",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 11,
+    "name": "African Aphid",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 12,
+    "name": "American Aphid",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 13,
+    "name": "Asian Aphid",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 14,
+    "name": "European Aphid",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 15,
+    "name": "False Aphid",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 16,
+    "name": "True Aphid",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 17,
+    "name": "Brown Aphid",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 18,
+    "name": "Yellow Aphid",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 19,
+    "name": "Blue Aphid",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 20,
+    "name": "Golden Aphid",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 21,
+    "name": "Silver Aphid",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 22,
+    "name": "Red Beetle",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 23,
+    "name": "Green Beetle",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 24,
+    "name": "Black Beetle",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 25,
+    "name": "White Beetle",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 26,
+    "name": "Spotted Beetle",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 27,
+    "name": "Striped Beetle",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 28,
+    "name": "Common Beetle",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 29,
+    "name": "Giant Beetle",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 30,
+    "name": "Lesser Beetle",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 31,
+    "name": "Greater Beetle",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 32,
+    "name": "African Beetle",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 33,
+    "name": "American Beetle",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 34,
+    "name": "Asian Beetle",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 35,
+    "name": "European Beetle",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 36,
+    "name": "False Beetle",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 37,
+    "name": "True Beetle",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 38,
+    "name": "Brown Beetle",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 39,
+    "name": "Yellow Beetle",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 40,
+    "name": "Blue Beetle",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 41,
+    "name": "Golden Beetle",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 42,
+    "name": "Silver Beetle",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 43,
+    "name": "Red Borer",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 44,
+    "name": "Green Borer",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 45,
+    "name": "Black Borer",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 46,
+    "name": "White Borer",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 47,
+    "name": "Spotted Borer",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 48,
+    "name": "Striped Borer",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 49,
+    "name": "Common Borer",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 50,
+    "name": "Giant Borer",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 51,
+    "name": "Lesser Borer",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 52,
+    "name": "Greater Borer",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 53,
+    "name": "African Borer",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 54,
+    "name": "American Borer",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 55,
+    "name": "Asian Borer",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 56,
+    "name": "European Borer",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 57,
+    "name": "False Borer",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 58,
+    "name": "True Borer",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 59,
+    "name": "Brown Borer",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 60,
+    "name": "Yellow Borer",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 61,
+    "name": "Blue Borer",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 62,
+    "name": "Golden Borer",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 63,
+    "name": "Silver Borer",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 64,
+    "name": "Red Caterpillar",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 65,
+    "name": "Green Caterpillar",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 66,
+    "name": "Black Caterpillar",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 67,
+    "name": "White Caterpillar",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 68,
+    "name": "Spotted Caterpillar",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 69,
+    "name": "Striped Caterpillar",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 70,
+    "name": "Common Caterpillar",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 71,
+    "name": "Giant Caterpillar",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 72,
+    "name": "Lesser Caterpillar",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 73,
+    "name": "Greater Caterpillar",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 74,
+    "name": "African Caterpillar",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 75,
+    "name": "American Caterpillar",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 76,
+    "name": "Asian Caterpillar",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 77,
+    "name": "European Caterpillar",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 78,
+    "name": "False Caterpillar",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 79,
+    "name": "True Caterpillar",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 80,
+    "name": "Brown Caterpillar",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 81,
+    "name": "Yellow Caterpillar",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 82,
+    "name": "Blue Caterpillar",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 83,
+    "name": "Golden Caterpillar",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 84,
+    "name": "Silver Caterpillar",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 85,
+    "name": "Red Fly",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 86,
+    "name": "Green Fly",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 87,
+    "name": "Black Fly",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 88,
+    "name": "White Fly",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 89,
+    "name": "Spotted Fly",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 90,
+    "name": "Striped Fly",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 91,
+    "name": "Common Fly",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 92,
+    "name": "Giant Fly",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 93,
+    "name": "Lesser Fly",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 94,
+    "name": "Greater Fly",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 95,
+    "name": "African Fly",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 96,
+    "name": "American Fly",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 97,
+    "name": "Asian Fly",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 98,
+    "name": "European Fly",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 99,
+    "name": "False Fly",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 100,
+    "name": "True Fly",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 101,
+    "name": "Brown Fly",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 102,
+    "name": "Yellow Fly",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 103,
+    "name": "Blue Fly",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 104,
+    "name": "Golden Fly",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 105,
+    "name": "Silver Fly",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 106,
+    "name": "Red Mite",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 107,
+    "name": "Green Mite",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 108,
+    "name": "Black Mite",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 109,
+    "name": "White Mite",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 110,
+    "name": "Spotted Mite",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 111,
+    "name": "Striped Mite",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 112,
+    "name": "Common Mite",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 113,
+    "name": "Giant Mite",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 114,
+    "name": "Lesser Mite",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 115,
+    "name": "Greater Mite",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 116,
+    "name": "African Mite",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 117,
+    "name": "American Mite",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 118,
+    "name": "Asian Mite",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 119,
+    "name": "European Mite",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 120,
+    "name": "False Mite",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 121,
+    "name": "True Mite",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 122,
+    "name": "Brown Mite",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 123,
+    "name": "Yellow Mite",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 124,
+    "name": "Blue Mite",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 125,
+    "name": "Golden Mite",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 126,
+    "name": "Silver Mite",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 127,
+    "name": "Red Moth",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 128,
+    "name": "Green Moth",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 129,
+    "name": "Black Moth",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 130,
+    "name": "White Moth",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 131,
+    "name": "Spotted Moth",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 132,
+    "name": "Striped Moth",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 133,
+    "name": "Common Moth",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 134,
+    "name": "Giant Moth",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 135,
+    "name": "Lesser Moth",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 136,
+    "name": "Greater Moth",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 137,
+    "name": "African Moth",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 138,
+    "name": "American Moth",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 139,
+    "name": "Asian Moth",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 140,
+    "name": "European Moth",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 141,
+    "name": "False Moth",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 142,
+    "name": "True Moth",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 143,
+    "name": "Brown Moth",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 144,
+    "name": "Yellow Moth",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 145,
+    "name": "Blue Moth",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 146,
+    "name": "Golden Moth",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 147,
+    "name": "Silver Moth",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 148,
+    "name": "Red Nematode",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 149,
+    "name": "Green Nematode",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 150,
+    "name": "Black Nematode",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 151,
+    "name": "White Nematode",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 152,
+    "name": "Spotted Nematode",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 153,
+    "name": "Striped Nematode",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 154,
+    "name": "Common Nematode",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 155,
+    "name": "Giant Nematode",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 156,
+    "name": "Lesser Nematode",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 157,
+    "name": "Greater Nematode",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 158,
+    "name": "African Nematode",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 159,
+    "name": "American Nematode",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 160,
+    "name": "Asian Nematode",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 161,
+    "name": "European Nematode",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 162,
+    "name": "False Nematode",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 163,
+    "name": "True Nematode",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 164,
+    "name": "Brown Nematode",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 165,
+    "name": "Yellow Nematode",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 166,
+    "name": "Blue Nematode",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 167,
+    "name": "Golden Nematode",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 168,
+    "name": "Silver Nematode",
+    "type": "Other",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 169,
+    "name": "Red Thrip",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 170,
+    "name": "Green Thrip",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 171,
+    "name": "Black Thrip",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 172,
+    "name": "White Thrip",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 173,
+    "name": "Spotted Thrip",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 174,
+    "name": "Striped Thrip",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 175,
+    "name": "Common Thrip",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 176,
+    "name": "Giant Thrip",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 177,
+    "name": "Lesser Thrip",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 178,
+    "name": "Greater Thrip",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 179,
+    "name": "African Thrip",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 180,
+    "name": "American Thrip",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 181,
+    "name": "Asian Thrip",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 182,
+    "name": "European Thrip",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 183,
+    "name": "False Thrip",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 184,
+    "name": "True Thrip",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 185,
+    "name": "Brown Thrip",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 186,
+    "name": "Yellow Thrip",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 187,
+    "name": "Blue Thrip",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 188,
+    "name": "Golden Thrip",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 189,
+    "name": "Silver Thrip",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 190,
+    "name": "Red Weevil",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 191,
+    "name": "Green Weevil",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 192,
+    "name": "Black Weevil",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 193,
+    "name": "White Weevil",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 194,
+    "name": "Spotted Weevil",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 195,
+    "name": "Striped Weevil",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 196,
+    "name": "Common Weevil",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 197,
+    "name": "Giant Weevil",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 198,
+    "name": "Lesser Weevil",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 199,
+    "name": "Greater Weevil",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 200,
+    "name": "African Weevil",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 201,
+    "name": "American Weevil",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 202,
+    "name": "Asian Weevil",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 203,
+    "name": "European Weevil",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 204,
+    "name": "False Weevil",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 205,
+    "name": "True Weevil",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 206,
+    "name": "Brown Weevil",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 207,
+    "name": "Yellow Weevil",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 208,
+    "name": "Blue Weevil",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 209,
+    "name": "Golden Weevil",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 210,
+    "name": "Silver Weevil",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 211,
+    "name": "Red Worm",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 212,
+    "name": "Green Worm",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 213,
+    "name": "Black Worm",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 214,
+    "name": "White Worm",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 215,
+    "name": "Spotted Worm",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 216,
+    "name": "Striped Worm",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 217,
+    "name": "Common Worm",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 218,
+    "name": "Giant Worm",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 219,
+    "name": "Lesser Worm",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 220,
+    "name": "Greater Worm",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 221,
+    "name": "African Worm",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 222,
+    "name": "American Worm",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 223,
+    "name": "Asian Worm",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 224,
+    "name": "European Worm",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 225,
+    "name": "False Worm",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 226,
+    "name": "True Worm",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 227,
+    "name": "Brown Worm",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 228,
+    "name": "Yellow Worm",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 229,
+    "name": "Blue Worm",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 230,
+    "name": "Golden Worm",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 231,
+    "name": "Silver Worm",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 232,
+    "name": "Red Bug",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 233,
+    "name": "Green Bug",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 234,
+    "name": "Black Bug",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 235,
+    "name": "White Bug",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 236,
+    "name": "Spotted Bug",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 237,
+    "name": "Striped Bug",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 238,
+    "name": "Common Bug",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 239,
+    "name": "Giant Bug",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 240,
+    "name": "Lesser Bug",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 241,
+    "name": "Greater Bug",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 242,
+    "name": "African Bug",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 243,
+    "name": "American Bug",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 244,
+    "name": "Asian Bug",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 245,
+    "name": "European Bug",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 246,
+    "name": "False Bug",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 247,
+    "name": "True Bug",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 248,
+    "name": "Brown Bug",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 249,
+    "name": "Yellow Bug",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  },
+  {
+    "id": 250,
+    "name": "Blue Bug",
+    "type": "Insect",
+    "affected_crops": [
+      "Maize",
+      "Tomato",
+      "Beans",
+      "Vegetables",
+      "Fruits"
+    ],
+    "damage": "Eats leaves, sucks sap, damages fruit.",
+    "control": "Neem oil, biological control, or specific insecticides."
+  }
+]
