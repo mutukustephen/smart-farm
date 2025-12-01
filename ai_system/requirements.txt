@@ -3,3 +3,6 @@ uvicorn
 numpy
 pandas
 python-multipart
+duckduckgo-search
+beautifulsoup4
+requests
